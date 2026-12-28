@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # docs
-STEP2_FRONTEND_BACKEND.md
+docs/
