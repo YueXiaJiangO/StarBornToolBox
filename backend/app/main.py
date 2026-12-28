@@ -1,3 +1,4 @@
+# FastAPI backend for StarBornToolBox 后端 API
 from fastapi import FastAPI
 
 app = FastAPI(title="StarBornToolBox")
