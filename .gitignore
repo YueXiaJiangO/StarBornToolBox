@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# docs
+STEP2_FRONTEND_BACKEND.md
