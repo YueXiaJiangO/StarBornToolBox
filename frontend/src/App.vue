@@ -1,7 +1,15 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+<script>
+  import { ref } from 'vue';
+
+  //data
+  const HealthUrl = ref("http://127.0.0.1:8765/api/health")
 </script>
 
 <template>
-  <HelloWorld />
+  <main>
+    <h1>Hello world!</h1>
+    <a :href="HealthUrl" target="_blank">
+      <button>Health Check</button>
+    </a>
+  </main>
 </template>
