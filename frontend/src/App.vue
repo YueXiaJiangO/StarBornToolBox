@@ -6,6 +6,14 @@
   interface CatalogItem {
     id: number;
     name: string;
+    role: string;
+    stage: string;
+    homestead_job: string;
+    race: string;
+    size: string;
+    riding: string;
+    diff_color: string;
+    battle_tag: string;
   }
 
   // 定义响应式变量
@@ -80,6 +88,14 @@
         >
         <el-table-column prop="id" label="ID" width="100"/>
         <el-table-column prop="name" label="名称"/>
+        <el-table-column prop="role" label="战斗定位"/>
+        <el-table-column prop="stage" label="阶段"/>
+        <el-table-column prop="homestead_job" label="家园工种"/>
+        <el-table-column prop="race" label="种族"/>
+        <el-table-column prop="size" label="体型"/>
+        <el-table-column prop="diff_color" label="异色"/>
+        <el-table-column prop="battle_tag" label="对决标签"/>
+
       </el-table>
     </el-space>
   </el-container>
