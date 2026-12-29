@@ -7,12 +7,14 @@
     id: number;
     name: string;
   }
-  //data
-  const health = ref('未检查')
+
+  // 定义响应式变量
+  const health = ref('未检查') 
   const items = ref<CatalogItem[]>([])
   const loading = ref(false)
   const error = ref('')
 
+  // 定义异步函数检查后端健康状态
   async function checkHealth() {
     try {
       const { data } = await axios.get('/api/health')
@@ -22,6 +24,7 @@
     }
   }
 
+  // 定义异步函数加载目录数据
   async function loadCatalog() {
     loading.value = true
     error.value = ''
@@ -34,7 +37,8 @@
       loading.value = false
     }
   }
-
+  
+  // 在组件挂载时调用检查健康状态和加载目录数据的函数
   onMounted(() => {
     checkHealth()
     loadCatalog()
@@ -48,7 +52,7 @@
       <el-alert
         :title="'后端状态: ' + health"
         type="success"
-        :closeable="false"
+        :closable="false"
       />
 
       <el-alert
@@ -62,7 +66,12 @@
         刷新目录
       </el-button>
 
-      <el-table v-loading="loading" :data="items" border style="width: 100%">
+      <el-table
+        v-loading="loading"
+        :data="items"
+        border
+        style="width: 100%"
+        >
         <el-table-column prop="id" label="ID" width="100"/>
         <el-table-column prop="name" label="名称"/>
       </el-table>
