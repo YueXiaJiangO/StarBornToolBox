@@ -22,12 +22,12 @@
   const loading = ref(false) // 加载状态
   const error = ref('') // 错误信息
   const keyword = ref('') // 搜索关键字
+  const selectedItem = ref<CatalogItem | null>(null)//选择暂存
   const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
     items.value.filter(item => 
       item.name.toLowerCase().includes(keyword.value.toLowerCase())
     )
-)
-
+  )
   // 定义异步函数检查后端健康状态
   async function checkHealth() {
     try {
@@ -51,7 +51,11 @@
       loading.value = false
     }
   }
-  
+
+  //定义函数选择物品
+  function selectItem(row: CatalogItem) {
+    selectedItem.value = row
+  }
   // 在组件挂载时调用检查健康状态和加载目录数据的函数
   onMounted(() => {
     checkHealth()
@@ -85,18 +89,22 @@
         :data="filteredItems"
         border
         style="width: 100%"
+        @row-click="selectItem"
         >
         <el-table-column prop="id" label="ID" width="100"/>
         <el-table-column prop="name" label="名称"/>
-        <el-table-column prop="role" label="战斗定位"/>
-        <el-table-column prop="stage" label="阶段"/>
-        <el-table-column prop="homestead_job" label="家园工种"/>
-        <el-table-column prop="race" label="种族"/>
-        <el-table-column prop="size" label="体型"/>
-        <el-table-column prop="diff_color" label="异色"/>
-        <el-table-column prop="battle_tag" label="对决标签"/>
-
       </el-table>
+      <el-card v-if="selectedItem">
+        <h3>{{ selectedItem.name }}</h3>
+        <p>战斗定位: {{ selectedItem.role }}</p>
+        <p>阶段: {{ selectedItem.stage }}</p>
+        <p>家园工种: {{ selectedItem.homestead_job }}</p>
+        <p>种族: {{ selectedItem.race }}</p>
+        <p>体型: {{ selectedItem.size }}</p>
+        <p>骑乘类型: {{ selectedItem.riding }}</p>
+        <p>异色: {{ selectedItem.diff_color }}</p>
+        <p>对决标签: {{ selectedItem.battle_tag }}</p>
+      </el-card>
     </el-space>
   </el-container>
 </template>
