@@ -8,7 +8,7 @@
     name: string;
   }
   //data
-  const Health = ref('未检查')
+  const health = ref('未检查')
   const items = ref<CatalogItem[]>([])
   const loading = ref(false)
   const error = ref('')
@@ -16,7 +16,7 @@
   async function checkHealth() {
     try {
       const { data } = await axios.get('/api/health')
-      Health.value = data.ok ? '后端正常' : '后端异常'
+      health.value = data.OK ? '后端正常' : '后端异常'
     } catch (e: any) {
       error.value = e.message
     }
@@ -27,7 +27,7 @@
     error.value = ''
     try {
       const { data } = await axios.get('/api/catalog')
-      items.value = data
+      items.value = data.items
     } catch (e: any) {
       error.value = e.message
     } finally {
@@ -43,23 +43,22 @@
 
 <template>
   <el-container style="padding: 24px">
-  <>
     <el-space direction="vertical" fill style="width: 100%">
       
       <el-alert
-        :title="'后端状态: ${health}'"
+        :title="'后端状态: ' + health"
         type="success"
         :closeable="false"
       />
 
       <el-alert
         v-if="error"
-        :title="'错误: ${error}'"
+        :title="'错误: ' + error"
         type="error"
-        :closeable="false"
+        :closable="false"
       />
 
-      <el-button type="orimary" @click="loadCatalog">
+      <el-button type="primary" @click="loadCatalog">
         刷新目录
       </el-button>
 

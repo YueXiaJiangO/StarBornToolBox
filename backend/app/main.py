@@ -17,5 +17,6 @@ def catalog():
         "items":[
             {"id": 1, "name": "Test Project1"},
             {"id": 2, "name": "Test Project2"},
+            {"id": 3, "name": "Test project3"},
         ]
     }
