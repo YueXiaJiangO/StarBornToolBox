@@ -1,6 +1,6 @@
 <script setup lang="ts">
   //页面组件：脚本 + 模板
-  import { onMounted, ref } from 'vue';
+  import { onMounted, computed,ref } from 'vue';
   import axios from 'axios';
 
   interface CatalogItem {
@@ -9,15 +9,21 @@
   }
 
   // 定义响应式变量
-  const health = ref('未检查') 
-  const items = ref<CatalogItem[]>([])
-  const loading = ref(false)
-  const error = ref('')
+  const health = ref('未检查') // 后端健康状态
+  const items = ref<CatalogItem[]>([]) // 目录项列表
+  const loading = ref(false) // 加载状态
+  const error = ref('') // 错误信息
+  const keyword = ref('') // 搜索关键字
+  const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
+    items.value.filter(item => 
+      item.name.toLowerCase().includes(keyword.value.toLowerCase())
+    )
+)
 
   // 定义异步函数检查后端健康状态
   async function checkHealth() {
     try {
-      const { data } = await axios.get('/api/health')
+      const { data } = await axios.get('/api/health') 
       health.value = data.OK ? '后端正常' : '后端异常'
     } catch (e: any) {
       error.value = e.message
@@ -65,10 +71,10 @@
       <el-button type="primary" @click="loadCatalog">
         刷新目录
       </el-button>
-
+      <el-input v-model="keyword" placeholder="搜索名称" />
       <el-table
         v-loading="loading"
-        :data="items"
+        :data="filteredItems"
         border
         style="width: 100%"
         >

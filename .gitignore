@@ -11,3 +11,6 @@ wheels/
 
 # docs
 docs/
+
+# file
+.openclaw_tmp_scan_promilia.py
