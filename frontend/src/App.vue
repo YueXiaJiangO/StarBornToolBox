@@ -25,7 +25,11 @@
   const selectedItem = ref<CatalogItem | null>(null)//选择暂存
   const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
     items.value.filter(item => 
-      item.name.toLowerCase().includes(keyword.value.toLowerCase())
+      item.id.toString().includes(keyword.value.toString()) ||
+      item.name.toLowerCase().includes(keyword.value.toLowerCase()) ||
+      item.role.toLowerCase().includes(keyword.value.toLowerCase()) ||
+      item.homestead_job.toLowerCase().includes(keyword.value.toLowerCase()) ||
+      item.battle_tag.toLowerCase().includes(keyword.value.toLowerCase())
     )
   )
   // 定义异步函数检查后端健康状态
@@ -93,18 +97,27 @@
         >
         <el-table-column prop="id" label="ID" width="100"/>
         <el-table-column prop="name" label="名称"/>
+        <el-table-column prop="role" label="战斗定位"/>
+        <el-table-column prop="homestead_job" label="家园工种"/>
+        <el-table-column prop="battle_tag" label="对决标签"/>
       </el-table>
-      <el-card v-if="selectedItem">
-        <h3>{{ selectedItem.name }}</h3>
-        <p>战斗定位: {{ selectedItem.role }}</p>
-        <p>阶段: {{ selectedItem.stage }}</p>
-        <p>家园工种: {{ selectedItem.homestead_job }}</p>
-        <p>种族: {{ selectedItem.race }}</p>
-        <p>体型: {{ selectedItem.size }}</p>
-        <p>骑乘类型: {{ selectedItem.riding }}</p>
-        <p>异色: {{ selectedItem.diff_color }}</p>
-        <p>对决标签: {{ selectedItem.battle_tag }}</p>
-      </el-card>
+      <el-descriptions 
+        v-if="selectedItem"
+        title="奇波详情"
+        direction="vertical"
+        border
+        style="margin-top: 20xp"
+      >
+        <el-descriptions-item >{{ selectedItem.name }}</el-descriptions-item>
+        <el-descriptions-item label="战斗定位">{{ selectedItem.role }}</el-descriptions-item>
+        <el-descriptions-item label="阶段">{{ selectedItem.stage }}</el-descriptions-item>
+        <el-descriptions-item label="家园工种">{{ selectedItem.homestead_job }}</el-descriptions-item>
+        <el-descriptions-item label="种族">{{ selectedItem.race }}</el-descriptions-item>
+        <el-descriptions-item label="体型">{{ selectedItem.size }}</el-descriptions-item>
+        <el-descriptions-item label="骑乘类型">{{ selectedItem.riding }}</el-descriptions-item>
+        <el-descriptions-item label="异色">{{ selectedItem.diff_color }}</el-descriptions-item>
+        <el-descriptions-item label="对决标签">{{ selectedItem.battle_tag }}</el-descriptions-item>
+      </el-descriptions>
     </el-space>
   </el-container>
 </template>
