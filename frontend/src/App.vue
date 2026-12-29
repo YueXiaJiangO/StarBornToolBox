@@ -5,6 +5,7 @@
 
   interface CatalogItem {
     id: number;
+    dex_num: string;
     name: string;
     role: string;
     stage: string;
@@ -22,15 +23,23 @@
   const loading = ref(false) // 加载状态
   const error = ref('') // 错误信息
   const keyword = ref('') // 搜索关键字
+  const selectedRole = ref('') // 战斗定位筛选
   const selectedItem = ref<CatalogItem | null>(null)//选择暂存
   const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
-    items.value.filter(item => 
-      item.id.toString().includes(keyword.value.toString()) ||
-      item.name.toLowerCase().includes(keyword.value.toLowerCase()) ||
-      item.role.toLowerCase().includes(keyword.value.toLowerCase()) ||
-      item.homestead_job.toLowerCase().includes(keyword.value.toLowerCase()) ||
-      item.battle_tag.toLowerCase().includes(keyword.value.toLowerCase())
-    )
+    items.value.filter(item => {
+      const text = [
+        item.dex_num,
+        item.name,
+        item.role,
+        item.homestead_job,
+        item.battle_tag,
+      ].join(' ').toLowerCase()
+
+      const matchKeyword = text.includes(keyword.value.toLocaleLowerCase())
+      const matchRole = !selectedRole.value || item.role === selectedRole.value
+
+      return matchKeyword && matchRole
+    })
   )
   // 定义异步函数检查后端健康状态
   async function checkHealth() {
@@ -88,6 +97,11 @@
         刷新目录
       </el-button>
       <el-input v-model="keyword" placeholder="搜索名称" />
+      <el-select v-model="selectedRole" placeholder="战斗定位">
+          <el-option label="全部" value="" />
+          <el-option label="辅助" value="辅助" />
+          <el-option label="输出" value="输出" />
+      </el-select>
       <el-table
         v-loading="loading"
         :data="filteredItems"
@@ -95,7 +109,7 @@
         style="width: 100%"
         @row-click="selectItem"
         >
-        <el-table-column prop="id" label="ID" width="100"/>
+        <el-table-column prop="dex_num" label="图鉴编号" width="100"/>
         <el-table-column prop="name" label="名称"/>
         <el-table-column prop="role" label="战斗定位"/>
         <el-table-column prop="homestead_job" label="家园工种"/>

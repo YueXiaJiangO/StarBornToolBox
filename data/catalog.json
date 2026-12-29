@@ -1,6 +1,7 @@
 {
     "items": [
         {"id": 1,
+         "dex_num": "1",
          "name": "小芽狐",
          "role": "辅助",
          "stage": "幼年期",
@@ -12,6 +13,7 @@
          "battle_tag": "远程、成长"
         },
         {"id": 2,
+         "dex_num": "2",
          "name": "蓬尾狐",
          "role": "辅助",
          "stage": "成长期",
@@ -23,6 +25,7 @@
          "battle_tag": "远程、成长"
         },
         {"id": 3,
+         "dex_num": "3",
          "name": "萝冠灵狐",
          "role": "辅助",
          "stage": "成熟期",
@@ -34,6 +37,7 @@
          "battle_tag": "远程、成长"
         },
         {"id": 4,
+         "dex_num": "4",
          "name": "焰哞哞",
          "role": "输出",
          "stage": "幼年期",
@@ -45,6 +49,7 @@
          "battle_tag": "近攻、爆发"
         },
         {"id": 5,
+         "dex_num": "5",
          "name": "焰牛牛",
          "role": "输出",
          "stage": "成长期",
