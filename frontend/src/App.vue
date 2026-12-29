@@ -9,7 +9,7 @@
   }
   //data
   const Health = ref('未检查')
-  const items = ref<CatalogItem[]>({})
+  const items = ref<CatalogItem[]>([])
   const loading = ref(false)
   const error = ref('')
 
@@ -21,10 +21,52 @@
       error.value = e.message
     }
   }
+
+  async function loadCatalog() {
+    loading.value = true
+    error.value = ''
+    try {
+      const { data } = await axios.get('/api/catalog')
+      items.value = data
+    } catch (e: any) {
+      error.value = e.message
+    } finally {
+      loading.value = false
+    }
+  }
+
+  onMounted(() => {
+    checkHealth()
+    loadCatalog()
+  })
 </script>
 
 <template>
-  <main>
-    <h1>Hello world!</h1>
-  </main>
+  <el-container style="padding: 24px">
+  <>
+    <el-space direction="vertical" fill style="width: 100%">
+      
+      <el-alert
+        :title="'后端状态: ${health}'"
+        type="success"
+        :closeable="false"
+      />
+
+      <el-alert
+        v-if="error"
+        :title="'错误: ${error}'"
+        type="error"
+        :closeable="false"
+      />
+
+      <el-button type="orimary" @click="loadCatalog">
+        刷新目录
+      </el-button>
+
+      <el-table v-loading="loading" :data="items" border style="width: 100%">
+        <el-table-column prop="id" label="ID" width="100"/>
+        <el-table-column prop="name" label="名称"/>
+      </el-table>
+    </el-space>
+  </el-container>
 </template>
