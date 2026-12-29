@@ -96,7 +96,7 @@
       <el-button type="primary" @click="loadCatalog">
         刷新目录
       </el-button>
-      <el-input v-model="keyword" placeholder="搜索名称" />
+      <el-input v-model="keyword" placeholder="搜索编号 / 名称 / 工种 / 标签" />
       <el-select v-model="selectedRole" placeholder="战斗定位">
           <el-option label="全部" value="" />
           <el-option label="辅助" value="辅助" />
@@ -121,9 +121,9 @@
           title="奇波详情"
           direction="vertical"
           border
-          style="margin-top: 20xp"
+          style="margin-top: 20px"
         >
-          <el-descriptions-item >{{ selectedItem.name }}</el-descriptions-item>
+          <el-descriptions-item label="名称">{{ selectedItem.name }}</el-descriptions-item>
           <el-descriptions-item label="战斗定位">{{ selectedItem.role }}</el-descriptions-item>
           <el-descriptions-item label="阶段">{{ selectedItem.stage }}</el-descriptions-item>
           <el-descriptions-item label="家园工种">{{ selectedItem.homestead_job }}</el-descriptions-item>
