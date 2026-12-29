@@ -6,6 +6,13 @@ dist/
 wheels/
 *.egg-info
 
+# depend
+node_modules/
+
+# cache
+.ruff_cache/
+.pytest_cache/
+
 # Virtual environments
 .venv
 
