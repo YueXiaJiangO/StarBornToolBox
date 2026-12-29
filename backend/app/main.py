@@ -1,5 +1,11 @@
 # FastAPI backend for StarBornToolBox 后端 API
+from pathlib import Path
+import io, re, sys, json
+
 from fastapi import FastAPI
+
+BASE_DIR = Path(__file__).resolve().parents[2]
+CATALOG_PATH = BASE_DIR / "data" / "catalog.json"
 
 app = FastAPI(title="StarBornToolBox")
 
@@ -13,10 +19,5 @@ def health():
 
 @app.get("/api/catalog")
 def catalog():
-    return {
-        "items":[
-            {"id": 1, "name": "Test Project1"},
-            {"id": 2, "name": "Test Project2"},
-            {"id": 3, "name": "Test project3"},
-        ]
-    }
+    with CATALOG_PATH.open("r", encoding="utf-8") as f:
+        return json.load(f)
