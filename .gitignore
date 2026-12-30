@@ -18,7 +18,7 @@ node_modules/
 
 # docs
 docs/
-
+.vscode/
 # file
 .openclaw_tmp_scan_promilia.py
 temp.html
