@@ -37,8 +37,8 @@ FIELD_KEYS = {
 # 一条奇波记录的数据模型；字段名必须与 frontend/src/App.vue 里的 CatalogItem 一致，
 # 写入 catalog.json 时由 save_catalog() 用 model_dump() 转回普通字典
 class CatalogItem(BaseModel):
-    id: int
-    dex_num: str
+    id: int          # 站内 pet ID（/pet/<id> 里的数字），以后可直接作数据库主键
+    dex_num: str     # 图鉴编号，可能带字母后缀，如 "11A" / "83B"
     name: str
     role: str
     stage: str
@@ -66,8 +66,11 @@ def pet_paths(client: httpx.Client) -> list[str]:
             hrefs.append(href)
     return list(dict.fromkeys(hrefs))
 
-def parse_pet(html: str) -> CatalogItem:
-    """把一张详情页的 HTML 解析成 CatalogItem（纯解析，不发网络请求）。"""
+def parse_pet(html: str, source_id: int) -> CatalogItem:
+    """把一张详情页的 HTML 解析成 CatalogItem（纯解析，不发网络请求）。
+
+    source_id 是站点 URL /pet/<数字> 里的数字，存为 item.id。
+    """
     parser = LexborHTMLParser(html)
     dex = parser.css_first('span[class*="pet-detail-hero_number"]') # 图鉴编号
     name = parser.css_first('h1') # 奇波名称
@@ -90,11 +93,13 @@ def parse_pet(html: str) -> CatalogItem:
     if missing:
         raise RuntimeError(f"页面缺少字段：{missing}")
 
-    # 图鉴编号形如 "No.1"，去掉前缀后同时作为 id 和 dex_num
+    # 图鉴编号形如 "No.1"、"No.11A"、"No.83B"；去掉 "No." 后存 dex_num
     dex_text = dex.text(strip=True).removeprefix("No.")
+    if not re.fullmatch(r"\d+[A-Z]?", dex_text):
+        raise RuntimeError(f"图鉴编号格式不认识：{dex_text!r}")
     item = {
-        "id": int(dex_text),
-        "dex_num": dex_text,
+        "id": source_id,      # 站内 ID，不等于图鉴编号
+        "dex_num": dex_text,  # 展示用图鉴编号，可能带字母后缀
         "name": name.text(strip=True),
         **{eng: fields[cn] for cn, eng in FIELD_KEYS.items()},  # role/stage/... 英文键，中文值
     }
@@ -104,14 +109,24 @@ def fetch_pet(client: httpx.Client, path: str) -> CatalogItem:
     """请求单只奇波详情页并解析；HTTP 非 2xx 会抛异常，由 main 捕获。"""
     r = client.get(path)
     r.raise_for_status()
-    return parse_pet(r.text)
+    # "/pet/500748" -> source_id = 500748
+    source_id = int(path.rsplit("/", 1)[-1])
+    return parse_pet(r.text, source_id)
+
+def sort_key(it: CatalogItem) -> tuple[int, str]:
+    """按图鉴编号自然排序：先比数字部分，再比字母后缀（1, 2, ..., 11, 11A, 12）。"""
+    m = re.fullmatch(r"(\d+)([A-Z]?)", it.dex_num)
+    if not m:
+        raise ValueError(f"非法图鉴编号: {it.dex_num}")
+    return int(m.group(1)), m.group(2)
 
 def save_catalog(items: list[CatalogItem]) -> None:
     """把全部条目按图鉴编号排序后写入 catalog.json。
 
+    id 是站内 pet ID（乱序），所以排序用 dex_num；
     先写 .json.tmp 再 os.replace，保证中途出错也不会留下半个 JSON。
     """
-    items = sorted(items, key=lambda it: it.id)
+    items = sorted(items, key=sort_key)
     # model_dump() 把 Pydantic 模型转成 dict；ensure_ascii=False 保留中文
     data = {"items": [it.model_dump() for it in items]}
     tmp = CATALOG_PATH.with_suffix(".json.tmp")
