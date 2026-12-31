@@ -105,6 +105,7 @@
       <el-table
         v-loading="loading"
         :data="filteredItems"
+        height="500"
         border
         style="width: 100%"
         @row-click="selectItem"
