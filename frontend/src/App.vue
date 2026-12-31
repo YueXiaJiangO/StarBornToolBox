@@ -1,22 +1,12 @@
 <script setup lang="ts">
   //页面组件：脚本 + 模板
   import { onMounted, computed,ref } from 'vue';
+  import type { CatalogItem } from './types'
   import CatalogFilters from './components/CatalogFilters.vue';
+  import CatalogTable from './components/CatalogTable.vue';
   import axios from 'axios';
 
-  interface CatalogItem {
-    id: number;
-    dex_num: string;
-    name: string;
-    role: string;
-    stage: string;
-    homestead_job: string;
-    race: string;
-    size: string;
-    riding: string;
-    diff_color: string;
-    battle_tag: string;
-  }
+
 
   // 定义响应式变量
   const health = ref('未检查') // 后端健康状态
@@ -107,27 +97,18 @@
       <el-button type="primary" @click="loadCatalog">
         刷新目录
       </el-button>
-      
+
       <CatalogFilters
         v-model:keyword="keyWord" 
         v-model:selected-role="selectedRole" 
         :role-option="roleOption"
       />
 
-      <el-table
-        v-loading="loading"
-        :data="filteredItems"
-        height="500"
-        border
-        style="width: 100%"
-        @row-click="selectItem"
-        >
-        <el-table-column prop="dex_num" label="图鉴编号" width="100"/>
-        <el-table-column prop="name" label="名称"/>
-        <el-table-column prop="role" label="战斗定位"/>
-        <el-table-column prop="homestead_job" label="家园工种"/>
-        <el-table-column prop="battle_tag" label="对决标签"/>
-      </el-table>
+      <CatalogTable
+        :items="filteredItems"
+        :loading="loading"
+        @select-Item="selectItem"
+      />
 
       <el-card>
         <el-descriptions 
