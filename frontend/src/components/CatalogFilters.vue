@@ -13,7 +13,7 @@
 </script>
 
 <template>
-  <div calss="filter">
+  <div class="filter">
     <el-input 
       :model-value="keyword"
       @update:model-value="emit('update:keyword', $event as string)"

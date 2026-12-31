@@ -1,5 +1,5 @@
 <script setup lang="ts">
-   import type { CatalogItem } from '../types'
+  import type { CatalogItem } from '../types'
   const emit = defineEmits<{
     selectItem: [row: CatalogItem]
   }>()
@@ -13,7 +13,7 @@
   <el-table
     v-loading="loading"
     :data="items"
-    height="500"
+    height="300"
     border
     style="width: 100%"
     @row-click="(row: CatalogItem) => emit('selectItem', row)"
