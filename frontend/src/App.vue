@@ -1,6 +1,7 @@
 <script setup lang="ts">
   //页面组件：脚本 + 模板
   import { onMounted, computed,ref } from 'vue';
+  import CatalogFilters from './components/CatalogFilters.vue';
   import axios from 'axios';
 
   interface CatalogItem {
@@ -22,7 +23,7 @@
   const items = ref<CatalogItem[]>([]) // 目录项列表
   const loading = ref(false) // 加载状态
   const error = ref('') // 错误信息
-  const keyword = ref('') // 搜索关键字
+  const keyWord = ref('') // 搜索关键字
   const selectedRole = ref('') // 战斗定位筛选
   const selectedItem = ref<CatalogItem | null>(null)//选择暂存
   const roleOption = computed(() => {
@@ -45,7 +46,7 @@
         item.battle_tag,
       ].join(' ').toLowerCase()
 
-      const matchKeyword = text.includes(keyword.value.toLocaleLowerCase())
+      const matchKeyword = text.includes(keyWord.value.toLocaleLowerCase())
       const matchRole = !selectedRole.value || item.role === selectedRole.value
 
       return matchKeyword && matchRole
@@ -106,16 +107,13 @@
       <el-button type="primary" @click="loadCatalog">
         刷新目录
       </el-button>
-      <el-input v-model="keyword" placeholder="搜索编号 / 名称 / 工种 / 标签" />
-      <el-select v-model="selectedRole" placeholder="战斗定位">
-          <el-option label="全部" value="" />
-          <el-option
-            v-for="r in roleOption"
-            :key="r"
-            :label="r"
-            :value="r"
-          />
-      </el-select>
+      
+      <CatalogFilters
+        v-model:keyword="keyWord" 
+        v-model:selected-role="selectedRole" 
+        :role-option="roleOption"
+      />
+
       <el-table
         v-loading="loading"
         :data="filteredItems"
@@ -130,6 +128,7 @@
         <el-table-column prop="homestead_job" label="家园工种"/>
         <el-table-column prop="battle_tag" label="对决标签"/>
       </el-table>
+
       <el-card>
         <el-descriptions 
           v-if="selectedItem"
