@@ -25,6 +25,11 @@
   const keyword = ref('') // 搜索关键字
   const selectedRole = ref('') // 战斗定位筛选
   const selectedItem = ref<CatalogItem | null>(null)//选择暂存
+  const roleOption = computed(() => {
+    const roles = new Set(items.value.map(item => item.role).filter(Boolean))
+    return [...roles]
+
+  })
   const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
     items.value.filter(item => {
       const text = [
@@ -99,8 +104,12 @@
       <el-input v-model="keyword" placeholder="搜索编号 / 名称 / 工种 / 标签" />
       <el-select v-model="selectedRole" placeholder="战斗定位">
           <el-option label="全部" value="" />
-          <el-option label="辅助" value="辅助" />
-          <el-option label="输出" value="输出" />
+          <el-option
+            v-for="r in roleOption"
+            :key="r"
+            :label="r"
+            :value="r"
+          />
       </el-select>
       <el-table
         v-loading="loading"
