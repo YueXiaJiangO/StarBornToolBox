@@ -31,7 +31,7 @@
         item.homestead_job,
         item.race,
         item.size,
-        item.riding,
+        item.riding,         
         item.diff_color,
         item.battle_tag,
       ].join(' ').toLowerCase()
