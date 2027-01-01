@@ -1,0 +1,115 @@
+<script setup lang="ts">
+  //页面组件：脚本 + 模板
+  import { onMounted, computed,ref } from 'vue';
+  import type { CatalogItem } from '../types'
+  import CatalogFilters from '../components/CatalogFilters.vue';
+  import CatalogTable from '../components/CatalogTable.vue';
+  import CatalogDetail from '../components/CatalogDetail.vue';
+  import axios from 'axios';
+
+
+
+  // 定义响应式变量
+  const health = ref('未检查') // 后端健康状态
+  const items = ref<CatalogItem[]>([]) // 目录项列表
+  const loading = ref(false) // 加载状态
+  const error = ref('') // 错误信息
+  const keyWord = ref('') // 搜索关键字
+  const selectedRole = ref('') // 战斗定位筛选
+  const selectedItem = ref<CatalogItem | null>(null)//选择暂存
+  const roleOption = computed(() => {
+    const roles = new Set(items.value.map(item => item.role).filter(Boolean))
+    return [...roles]
+  })
+  const filteredItems = computed(() => // 定义计算属性，根据关键字过滤目录项
+    items.value.filter(item => {
+      const text = [
+        item.dex_num,
+        item.name,
+        item.role,
+        item.stage,
+        item.homestead_job,
+        item.race,
+        item.size,
+        item.riding,
+        item.diff_color,
+        item.battle_tag,
+      ].join(' ').toLowerCase()
+
+      const matchKeyword = text.includes(keyWord.value.toLocaleLowerCase())
+      const matchRole = !selectedRole.value || item.role === selectedRole.value
+
+      return matchKeyword && matchRole
+    })
+  )
+  // 定义异步函数检查后端健康状态
+  async function checkHealth() {
+    try {
+      const { data } = await axios.get('/api/health') 
+      health.value = data.OK ? '后端正常' : '后端异常'
+    } catch (e: any) {
+      error.value = e.message
+    }
+  }
+
+  // 定义异步函数加载目录数据
+  async function loadCatalog() {
+    loading.value = true
+    error.value = ''
+    try {
+      const { data } = await axios.get('/api/catalog')
+      items.value = data.items
+    } catch (e: any) {
+      error.value = e.message
+    } finally {
+      loading.value = false
+    }
+  }
+
+  //定义函数选择物品
+  function selectItem(row: CatalogItem) {
+    selectedItem.value = row
+  }
+  // 在组件挂载时调用检查健康状态和加载目录数据的函数
+  onMounted(() => {
+    checkHealth()
+    loadCatalog()
+  })
+</script>
+
+<template>
+  <el-space direction="vertical" fill style="width: 100%">
+    <el-alert
+      :title="'后端状态: ' + health"
+      type="success"
+      :closable="false"
+    />
+
+    <el-alert
+      v-if="error"
+      :title="'错误: ' + error"
+      type="error"
+      :closable="false"
+    />
+
+    <el-button type="primary" @click="loadCatalog">
+      刷新目录
+    </el-button>
+
+    <CatalogFilters
+      v-model:keyword="keyWord" 
+      v-model:selected-role="selectedRole" 
+      :role-option="roleOption"
+    />
+
+    <CatalogTable
+      :items="filteredItems"
+      :loading="loading"
+      @select-item="selectItem"
+    />
+
+    <CatalogDetail
+      :selected-item="selectedItem"
+    />
+  </el-space>
+</template>
