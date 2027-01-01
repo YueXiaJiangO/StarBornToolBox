@@ -10,7 +10,7 @@
     </el-header>
     <el-container>
       <el-aside width="100px">
-        <el-menu router mode="vertical" :ellipsis="false" :default-active="route.path">
+        <el-menu router mode="vertical" :default-active="route.path">
           <el-menu-item index="/">Home</el-menu-item>
           <el-menu-item index="/catalog">Catalog</el-menu-item>
           <el-menu-item index="/calculator">Calculator</el-menu-item>

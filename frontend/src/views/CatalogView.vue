@@ -8,9 +8,7 @@
   import axios from 'axios';
 
 
-
   // 定义响应式变量
-  const health = ref('未检查') // 后端健康状态
   const items = ref<CatalogItem[]>([]) // 目录项列表
   const loading = ref(false) // 加载状态
   const error = ref('') // 错误信息
@@ -42,15 +40,7 @@
       return matchKeyword && matchRole
     })
   )
-  // 定义异步函数检查后端健康状态
-  async function checkHealth() {
-    try {
-      const { data } = await axios.get('/api/health') 
-      health.value = data.OK ? '后端正常' : '后端异常'
-    } catch (e: any) {
-      error.value = e.message
-    }
-  }
+
 
   // 定义异步函数加载目录数据
   async function loadCatalog() {
@@ -70,28 +60,14 @@
   function selectItem(row: CatalogItem) {
     selectedItem.value = row
   }
-  // 在组件挂载时调用检查健康状态和加载目录数据的函数
+  // 在组件挂载时调用加载目录数据的函数
   onMounted(() => {
-    checkHealth()
     loadCatalog()
   })
 </script>
 
 <template>
   <el-space direction="vertical" fill style="width: 100%">
-    <el-alert
-      :title="'后端状态: ' + health"
-      type="success"
-      :closable="false"
-    />
-
-    <el-alert
-      v-if="error"
-      :title="'错误: ' + error"
-      type="error"
-      :closable="false"
-    />
-
     <el-button type="primary" @click="loadCatalog">
       刷新目录
     </el-button>
