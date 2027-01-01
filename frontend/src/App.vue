@@ -1,18 +1,20 @@
 <script setup lang="ts">
+  import { useRoute } from 'vue-router'
+  const route = useRoute()
 </script>
 
 <template>
-  <el-container style="padding: 24px; display: flex;">
+  <el-container>
     <el-header>
       <h1>StarBornToolBox</h1>
     </el-header>
     <el-container>
       <el-asider>
-        <el-menu router mode="vertical" :ellipsis="false">
+        <el-menu router mode="vertical" :ellipsis="false" :default-active="route.path">
           <el-menu-item index="/">Home</el-menu-item>
           <el-menu-item index="/catalog">Catalog</el-menu-item>
           <el-menu-item index="/calculator">Calculator</el-menu-item>
-          <el-menu-item index="/setting">Setting</el-menu-item>
+          <el-menu-item index="/settings">Setting</el-menu-item>
         </el-menu>
       </el-asider>
       <el-main>
