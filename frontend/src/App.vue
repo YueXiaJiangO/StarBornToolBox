@@ -9,14 +9,14 @@
       <h1>StarBornToolBox</h1>
     </el-header>
     <el-container>
-      <el-asider>
+      <el-aside width="100px">
         <el-menu router mode="vertical" :ellipsis="false" :default-active="route.path">
           <el-menu-item index="/">Home</el-menu-item>
           <el-menu-item index="/catalog">Catalog</el-menu-item>
           <el-menu-item index="/calculator">Calculator</el-menu-item>
           <el-menu-item index="/settings">Setting</el-menu-item>
         </el-menu>
-      </el-asider>
+      </el-aside>
       <el-main>
         <router-view />
       </el-main>
