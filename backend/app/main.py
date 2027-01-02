@@ -14,7 +14,7 @@ async def root():
 def health():
     return {"OK": True}
 
-# 图鉴数据：每次请求都从 data/catalog.json 现读，改了数据文件不用重启后端
+# 图鉴数据：每次请求都从 data/catalog/catalog.json 现读，改了数据文件不用重启后端
 @app.get("/api/catalog")
 def catalog():
     return catalog_data()

@@ -1,11 +1,11 @@
 """
-抓取 promilia.wiki 的全部奇波图鉴数据，写入 data/catalog.json。
+抓取 promilia.wiki 的全部奇波图鉴数据，写入 data/catalog/catalog.json。
 
 流程：
 1. 从 /pet?size=all 列表页收集所有 /pet/<数字> 详情页路径（约 216 只）
 2. 逐个请求详情页，解析名称、图鉴编号和 dl 属性表
 3. 用 CatalogItem 做结构校验（字段名与前端/后端约定一致）
-4. 全部成功后按图鉴编号排序，原子写入 data/catalog.json
+4. 全部成功后按图鉴编号排序，原子写入 data/catalog/catalog.json
 
 运行：uv run python scripts/sync_promilia.py
 数据约定和字段映射说明见 docs/STEP3_DATA_SYNC.md
@@ -20,7 +20,7 @@ from pydantic import BaseModel
 BASE_URL = "https://promilia.wiki"
 # 项目根目录：脚本在 scripts/ 下，parents[1] 就是 F:\StarBornToolBox
 ROOT = Path(__file__).resolve().parents[1]
-CATALOG_PATH = ROOT / "data" / "catalog.json"
+CATALOG_PATH = ROOT / "data" / "catalog" / "catalog.json"
 
 # 页面中文标签 -> 数据模型英文键的对照表（值保持中文，不翻译）
 FIELD_KEYS = {

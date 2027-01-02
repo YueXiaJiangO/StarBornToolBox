@@ -1,4 +1,4 @@
-// 与后端 /api/catalog 返回的 JSON 字段一一对应（即 data/catalog.json 里每条记录的 key）
+// 与后端 /api/catalog 返回的 JSON 字段一一对应（即 data/catalog/catalog.json 里每条记录的 key）
 export interface CatalogItem {
     id: number;
     dex_num: string;

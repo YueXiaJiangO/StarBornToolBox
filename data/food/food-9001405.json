@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "azpr-content/2",
+  "module": "food",
+  "id": "9001405",
+  "uid": "item:9001405",
+  "title": "臻品暖洋洋炖菜",
+  "subtitle": "战斗 · 5星",
+  "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续400秒",
+  "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续400秒",
+  "category": "战斗",
+  "tags": [
+    "common_item",
+    "料理",
+    "战斗",
+    "5星"
+  ],
+  "image": {
+    "url": "/media/cbt3/Tex_icon_item_dishes01.png",
+    "alt": "tex_icon_item_dishes01.png",
+    "contentType": "image/png",
+    "source": "CN_PC_3217420"
+  },
+  "attributes": [
+    {
+      "label": "稀有度",
+      "value": "5星"
+    },
+    {
+      "label": "料理类型",
+      "value": "战斗"
+    },
+    {
+      "label": "奇波饱腹值",
+      "value": "100"
+    },
+    {
+      "label": "特殊描述",
+      "value": "长时间的炖煮以及恰当的调味，让这道家常的料理焕发新生。它的味道让人想起冬日夜晚的温馨小聚，汤的温度能够让人很快被暖意裹挟，驱散疲倦。"
+    },
+    {
+      "label": "类型id",
+      "value": "355"
+    },
+    {
+      "label": "标签",
+      "value": "料理"
+    }
+  ],
+  "relations": [
+    {
+      "relation": "获取方式",
+      "target": "家园-料理铺",
+      "to": "/home/facility-20271",
+      "sourcePackageVersion": "3217420",
+      "sourceJumpId": "50022"
+    }
+  ],
+  "source": {
+    "entityUid": "item:9001405",
+    "primaryId": "9001405"
+  },
+  "exchangeUsage": {
+    "facilityTitle": "交易站",
+    "facilityHref": "/home/facility-60011",
+    "marketHref": "/market",
+    "totalOrderCount": 0,
+    "orders": [],
+    "sellEntry": {
+      "id": "10310425",
+      "price": 5600,
+      "currencyName": "闪亮的硬币",
+      "currencyHref": "/items/103",
+      "tags": [
+        "丰盈玉米",
+        "狼椒",
+        "红茄",
+        "糖心包菜"
+      ]
+    }
+  },
+  "growthSources": {
+    "sourceVersion": "CN_PC_1.0.0.30_3217420_NATIVE_CHS",
+    "key": "3:9001405",
+    "item": {
+      "farms": [],
+      "periodic": [],
+      "acquisition": [
+        {
+          "relation": "获取方式",
+          "target": "家园-料理铺",
+          "to": "/home/facility-20271",
+          "sourcePackageVersion": "3217420",
+          "sourceJumpId": "50022"
+        }
+      ]
+    },
+    "farms": {},
+    "resources": {}
+  },
+  "productRecipes": [
+    {
+      "tier": 5,
+      "quantity": 1,
+      "required": [
+        {
+          "name": "臻品玉米粉",
+          "href": "/items/1400505",
+          "quantity": 2,
+          "quality": "matched"
+        },
+        {
+          "name": "臻品红茄酱",
+          "href": "/items/1400405",
+          "quantity": 4,
+          "quality": "matched"
+        },
+        {
+          "name": "臻品狼椒粉",
+          "href": "/items/1400305",
+          "quantity": 2,
+          "quality": "matched"
+        },
+        {
+          "name": "臻品糖心包菜",
+          "href": "/items/400605",
+          "quantity": 2,
+          "quality": "matched"
+        }
+      ],
+      "choices": [],
+      "source": {
+        "table": "products_multi_quality",
+        "rowId": "1010:5",
+        "field": "calculateNeedMaterial"
+      }
+    }
+  ]
+}

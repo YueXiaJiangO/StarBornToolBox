@@ -1,0 +1,6328 @@
+{
+  "schemaVersion": "azpr-content/2",
+  "module": "food",
+  "count": 253,
+  "items": [
+    {
+      "id": "306000",
+      "title": "红果",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/250c0a63ae2c7b038adae7cb1995bfbfd53a6111a92088df01a6c4c856f5903f.webp",
+        "alt": "tex_icon_item_fruit04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 4708
+      },
+      "href": "/food/306000",
+      "detailUrl": "/content/v2/details/food/306000.json.gz"
+    },
+    {
+      "id": "306001",
+      "title": "清月果",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cee310eaf3cfc168e3828b2e1a87ba37c1612c81d3d572da6bacdaa27a2e3ca4.webp",
+        "alt": "tex_icon_item_fruit06.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8450
+      },
+      "href": "/food/306001",
+      "detailUrl": "/content/v2/details/food/306001.json.gz"
+    },
+    {
+      "id": "306002",
+      "title": "苦阳果",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b4dcd07f54421bb519fcdc9bf8f3ea5387feda76d5d05604bb8b9ff4664e8af9.webp",
+        "alt": "tex_icon_item_fruit03.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8158
+      },
+      "href": "/food/306002",
+      "detailUrl": "/content/v2/details/food/306002.json.gz"
+    },
+    {
+      "id": "306003",
+      "title": "桃荔子",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0236cd0bf133d585dc600475aa46ee99b1be753ece52efcf3ceaacad3f7257d1.webp",
+        "alt": "tex_icon_item_fruit05.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9438
+      },
+      "href": "/food/306003",
+      "detailUrl": "/content/v2/details/food/306003.json.gz"
+    },
+    {
+      "id": "306004",
+      "title": "汁石",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/28f59900a7f79be63f7fb84e543c7ea6ab19f1edf2ddd63adec4d3539bdba1d1.webp",
+        "alt": "tex_icon_item_fruit01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 5284
+      },
+      "href": "/food/306004",
+      "detailUrl": "/content/v2/details/food/306004.json.gz"
+    },
+    {
+      "id": "306006",
+      "title": "斑红菇",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2faa8f92651e31c184fe176fce189b7fd2abf8e4667f7f2c32ca430883a5198e.webp",
+        "alt": "tex_icon_item_fruit07.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8852
+      },
+      "href": "/food/306006",
+      "detailUrl": "/content/v2/details/food/306006.json.gz"
+    },
+    {
+      "id": "306012",
+      "title": "鹰咬豆",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "材料",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e43f87c178925b6a77acba8cc6bcd32f59cba6ebca1ffd4433f7db30f4ae79c5.webp",
+        "alt": "tex_icon_item_eaglebeans.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10358
+      },
+      "href": "/food/306012",
+      "detailUrl": "/content/v2/details/food/306012.json.gz"
+    },
+    {
+      "id": "307000",
+      "title": "曼德龙草",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色架势破坏效率提升10%，持续300秒",
+      "body": "食用后全体角色架势破坏效率提升10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/82423c469a1cef79fb09ec89a5263d340f2f225ac02a4ccf74d9d3c872f54052.webp",
+        "alt": "tex_icon_item_drug01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8820
+      },
+      "href": "/food/307000",
+      "detailUrl": "/content/v2/details/food/307000.json.gz"
+    },
+    {
+      "id": "307001",
+      "title": "水霖花",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色伤害增幅增加8%，持续300秒",
+      "body": "食用后全体角色伤害增幅增加8%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a243b9e431a75c8cbd5c278a58c21d3fbc7b663c7c098a469aad3815be12787b.webp",
+        "alt": "tex_icon_item_drug02.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12634
+      },
+      "href": "/food/307001",
+      "detailUrl": "/content/v2/details/food/307001.json.gz"
+    },
+    {
+      "id": "307002",
+      "title": "余烬菇",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力提升10%，持续300秒",
+      "body": "食用后全体角色攻击力提升10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/09284b76e576b0d2935139d6a24985f70cb0bd4ddb54cf93ba21cbc3b833ba1f.webp",
+        "alt": "tex_icon_item_drug03.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8128
+      },
+      "href": "/food/307002",
+      "detailUrl": "/content/v2/details/food/307002.json.gz"
+    },
+    {
+      "id": "307003",
+      "title": "空之莲",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色超限强度增加80，持续300秒",
+      "body": "食用后全体角色超限强度增加80，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9d51f84185462d2ec0b14c7c936075d1241b35f686355646e35896aa6b000204.webp",
+        "alt": "tex_icon_item_drug04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11662
+      },
+      "href": "/food/307003",
+      "detailUrl": "/content/v2/details/food/307003.json.gz"
+    },
+    {
+      "id": "307004",
+      "title": "霜狼茅",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色防御穿透增加6%，持续300秒",
+      "body": "食用后全体角色防御穿透增加6%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3bc8e56c23bd2d91186be166e46ab2582c27f9a0dcd3b9e33fe8c5d30ad72b2c.webp",
+        "alt": "tex_icon_item_drug05.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8562
+      },
+      "href": "/food/307004",
+      "detailUrl": "/content/v2/details/food/307004.json.gz"
+    },
+    {
+      "id": "307005",
+      "title": "震雷果",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率增加4%，暴击伤害增加8%，持续300秒",
+      "body": "食用后全体角色暴击率增加4%，暴击伤害增加8%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4b3abe6e1bd92748de09f15b90109f539a2755b2d9a4beeb9fbc3a3d3eee4350.webp",
+        "alt": "tex_icon_item_drug06.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8884
+      },
+      "href": "/food/307005",
+      "detailUrl": "/content/v2/details/food/307005.json.gz"
+    },
+    {
+      "id": "307006",
+      "title": "喵须草",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色超限会心率提升6%，持续300秒",
+      "body": "食用后全体角色超限会心率提升6%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3789ddbdbf89398474feb566eb15a2f3796aad27a18053a4974c5033dd3d0fac.webp",
+        "alt": "tex_icon_item_drug07.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11830
+      },
+      "href": "/food/307006",
+      "detailUrl": "/content/v2/details/food/307006.json.gz"
+    },
+    {
+      "id": "307007",
+      "title": "夜明菇",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加50，防御力增加50，持续300秒",
+      "body": "食用后全体角色攻击力增加50，防御力增加50，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/88aad79d44f765f930b877c96854a3bc5b62efe9b585154da5113b69c26a431b.webp",
+        "alt": "tex_icon_item_drug08.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 7738
+      },
+      "href": "/food/307007",
+      "detailUrl": "/content/v2/details/food/307007.json.gz"
+    },
+    {
+      "id": "307008",
+      "title": "薰影草",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色全属性伤害提升8%，持续300秒",
+      "body": "食用后全体角色全属性伤害提升8%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "药材",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/fbe5a13400a31b345630a77528d5f271eecb273cbb3694617dcf61cbdea719c7.webp",
+        "alt": "tex_icon_item_drug09.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9324
+      },
+      "href": "/food/307008",
+      "detailUrl": "/content/v2/details/food/307008.json.gz"
+    },
+    {
+      "id": "307009",
+      "title": "强效的曼德龙草",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色架势破坏效率提升15%，持续350秒",
+      "body": "食用后全体角色架势破坏效率提升15%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/82423c469a1cef79fb09ec89a5263d340f2f225ac02a4ccf74d9d3c872f54052.webp",
+        "alt": "tex_icon_item_drug01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8820
+      },
+      "href": "/food/307009",
+      "detailUrl": "/content/v2/details/food/307009.json.gz"
+    },
+    {
+      "id": "307010",
+      "title": "强效的水霖花",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色伤害增幅增加12%，持续350秒",
+      "body": "食用后全体角色伤害增幅增加12%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a243b9e431a75c8cbd5c278a58c21d3fbc7b663c7c098a469aad3815be12787b.webp",
+        "alt": "tex_icon_item_drug02.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12634
+      },
+      "href": "/food/307010",
+      "detailUrl": "/content/v2/details/food/307010.json.gz"
+    },
+    {
+      "id": "307011",
+      "title": "强效的余烬菇",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力提升15%，持续350秒",
+      "body": "食用后全体角色攻击力提升15%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/09284b76e576b0d2935139d6a24985f70cb0bd4ddb54cf93ba21cbc3b833ba1f.webp",
+        "alt": "tex_icon_item_drug03.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8128
+      },
+      "href": "/food/307011",
+      "detailUrl": "/content/v2/details/food/307011.json.gz"
+    },
+    {
+      "id": "307012",
+      "title": "强效的空之莲",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加120，持续350秒",
+      "body": "食用后全体角色超限强度增加120，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9d51f84185462d2ec0b14c7c936075d1241b35f686355646e35896aa6b000204.webp",
+        "alt": "tex_icon_item_drug04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11662
+      },
+      "href": "/food/307012",
+      "detailUrl": "/content/v2/details/food/307012.json.gz"
+    },
+    {
+      "id": "307013",
+      "title": "强效的霜狼茅",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色防御穿透增加9%，持续350秒",
+      "body": "食用后全体角色防御穿透增加9%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3bc8e56c23bd2d91186be166e46ab2582c27f9a0dcd3b9e33fe8c5d30ad72b2c.webp",
+        "alt": "tex_icon_item_drug05.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8562
+      },
+      "href": "/food/307013",
+      "detailUrl": "/content/v2/details/food/307013.json.gz"
+    },
+    {
+      "id": "307014",
+      "title": "强效的震雷果",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率增加6%，暴击伤害增加12%，持续350秒",
+      "body": "食用后全体角色暴击率增加6%，暴击伤害增加12%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4b3abe6e1bd92748de09f15b90109f539a2755b2d9a4beeb9fbc3a3d3eee4350.webp",
+        "alt": "tex_icon_item_drug06.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8884
+      },
+      "href": "/food/307014",
+      "detailUrl": "/content/v2/details/food/307014.json.gz"
+    },
+    {
+      "id": "307015",
+      "title": "强效的喵须草",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限会心率提升9%，持续350秒",
+      "body": "食用后全体角色超限会心率提升9%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3789ddbdbf89398474feb566eb15a2f3796aad27a18053a4974c5033dd3d0fac.webp",
+        "alt": "tex_icon_item_drug07.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11830
+      },
+      "href": "/food/307015",
+      "detailUrl": "/content/v2/details/food/307015.json.gz"
+    },
+    {
+      "id": "307016",
+      "title": "强效的夜明菇",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加75，防御力增加75，持续350秒",
+      "body": "食用后全体角色攻击力增加75，防御力增加75，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/88aad79d44f765f930b877c96854a3bc5b62efe9b585154da5113b69c26a431b.webp",
+        "alt": "tex_icon_item_drug08.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 7738
+      },
+      "href": "/food/307016",
+      "detailUrl": "/content/v2/details/food/307016.json.gz"
+    },
+    {
+      "id": "307017",
+      "title": "强效的薰影草",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色全属性伤害提升12%，持续350秒",
+      "body": "食用后全体角色全属性伤害提升12%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/fbe5a13400a31b345630a77528d5f271eecb273cbb3694617dcf61cbdea719c7.webp",
+        "alt": "tex_icon_item_drug09.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9324
+      },
+      "href": "/food/307017",
+      "detailUrl": "/content/v2/details/food/307017.json.gz"
+    },
+    {
+      "id": "602001",
+      "title": "雾荧蕈",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0b9356763edb6e8b8c3b2e0307553141e80f05eb68b82a4ef3fc2235a00ef43a.webp",
+        "alt": "tex_icon_item_fieldxysg01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 5384
+      },
+      "href": "/food/602001",
+      "detailUrl": "/content/v2/details/food/602001.json.gz"
+    },
+    {
+      "id": "602002",
+      "title": "赤化汁石",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b5d615550212a351589d5f0e3dfb8281721d0704479686958fc4e87a135fe7a2.webp",
+        "alt": "tex_icon_item_fieldxysg02.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9152
+      },
+      "href": "/food/602002",
+      "detailUrl": "/content/v2/details/food/602002.json.gz"
+    },
+    {
+      "id": "602003",
+      "title": "晶幽莓",
+      "subtitle": "战斗 · 1星",
+      "summary": "食用后全体角色攻击力增加30，持续300秒",
+      "body": "食用后全体角色攻击力增加30，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "野果",
+        "战斗",
+        "1星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/40c069e4aa4f592a786ee322e79e538cc81194ad9650b2cba81e81c213d789a7.webp",
+        "alt": "tex_icon_item_fruit02.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6658
+      },
+      "href": "/food/602003",
+      "detailUrl": "/content/v2/details/food/602003.json.gz"
+    },
+    {
+      "id": "9000101",
+      "title": "普通金麦面包",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加40，持续300秒",
+      "body": "食用后全体角色防御力增加40，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/79e51d654d08be766978a29c87c49b91822ac2ce0986a9c1acd3f22fa83de213.webp",
+        "alt": "tex_icon_item_dishes201.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6726
+      },
+      "href": "/food/9000101",
+      "detailUrl": "/content/v2/details/food/9000101.json.gz"
+    },
+    {
+      "id": "9000102",
+      "title": "优质金麦面包",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加40，持续325秒",
+      "body": "食用后全体角色防御力增加40，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/79e51d654d08be766978a29c87c49b91822ac2ce0986a9c1acd3f22fa83de213.webp",
+        "alt": "tex_icon_item_dishes201.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6726
+      },
+      "href": "/food/9000102",
+      "detailUrl": "/content/v2/details/food/9000102.json.gz"
+    },
+    {
+      "id": "9000103",
+      "title": "卓越金麦面包",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加40，持续350秒",
+      "body": "食用后全体角色防御力增加40，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/79e51d654d08be766978a29c87c49b91822ac2ce0986a9c1acd3f22fa83de213.webp",
+        "alt": "tex_icon_item_dishes201.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6726
+      },
+      "href": "/food/9000103",
+      "detailUrl": "/content/v2/details/food/9000103.json.gz"
+    },
+    {
+      "id": "9000104",
+      "title": "完美金麦面包",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加40，持续375秒",
+      "body": "食用后全体角色防御力增加40，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/79e51d654d08be766978a29c87c49b91822ac2ce0986a9c1acd3f22fa83de213.webp",
+        "alt": "tex_icon_item_dishes201.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6726
+      },
+      "href": "/food/9000104",
+      "detailUrl": "/content/v2/details/food/9000104.json.gz"
+    },
+    {
+      "id": "9000105",
+      "title": "臻品金麦面包",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加40，持续400秒",
+      "body": "食用后全体角色防御力增加40，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/79e51d654d08be766978a29c87c49b91822ac2ce0986a9c1acd3f22fa83de213.webp",
+        "alt": "tex_icon_item_dishes201.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6726
+      },
+      "href": "/food/9000105",
+      "detailUrl": "/content/v2/details/food/9000105.json.gz"
+    },
+    {
+      "id": "9000201",
+      "title": "普通玉米煎饼",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续300秒",
+      "body": "食用后全体角色防御力增加30，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a305050025e8b9306594612e59d3dc057a67e0f16e1bf7f1aa2fac7ea70259a8.webp",
+        "alt": "tex_icon_item_dishes202.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8080
+      },
+      "href": "/food/9000201",
+      "detailUrl": "/content/v2/details/food/9000201.json.gz"
+    },
+    {
+      "id": "9000202",
+      "title": "优质玉米煎饼",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续325秒",
+      "body": "食用后全体角色防御力增加30，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a305050025e8b9306594612e59d3dc057a67e0f16e1bf7f1aa2fac7ea70259a8.webp",
+        "alt": "tex_icon_item_dishes202.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8080
+      },
+      "href": "/food/9000202",
+      "detailUrl": "/content/v2/details/food/9000202.json.gz"
+    },
+    {
+      "id": "9000203",
+      "title": "卓越玉米煎饼",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续350秒",
+      "body": "食用后全体角色防御力增加30，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a305050025e8b9306594612e59d3dc057a67e0f16e1bf7f1aa2fac7ea70259a8.webp",
+        "alt": "tex_icon_item_dishes202.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8080
+      },
+      "href": "/food/9000203",
+      "detailUrl": "/content/v2/details/food/9000203.json.gz"
+    },
+    {
+      "id": "9000204",
+      "title": "完美玉米煎饼",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续375秒",
+      "body": "食用后全体角色防御力增加30，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a305050025e8b9306594612e59d3dc057a67e0f16e1bf7f1aa2fac7ea70259a8.webp",
+        "alt": "tex_icon_item_dishes202.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8080
+      },
+      "href": "/food/9000204",
+      "detailUrl": "/content/v2/details/food/9000204.json.gz"
+    },
+    {
+      "id": "9000205",
+      "title": "臻品玉米煎饼",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续400秒",
+      "body": "食用后全体角色防御力增加30，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a305050025e8b9306594612e59d3dc057a67e0f16e1bf7f1aa2fac7ea70259a8.webp",
+        "alt": "tex_icon_item_dishes202.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8080
+      },
+      "href": "/food/9000205",
+      "detailUrl": "/content/v2/details/food/9000205.json.gz"
+    },
+    {
+      "id": "9000301",
+      "title": "普通惊奇爆谷",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续300秒",
+      "body": "食用后全体角色防御力增加20，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/da9930200248204f92148e689db48b49d54d38eeec727831b5fa460d39641c25.webp",
+        "alt": "tex_icon_item_dishes203.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12246
+      },
+      "href": "/food/9000301",
+      "detailUrl": "/content/v2/details/food/9000301.json.gz"
+    },
+    {
+      "id": "9000302",
+      "title": "优质惊奇爆谷",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续325秒",
+      "body": "食用后全体角色防御力增加20，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/da9930200248204f92148e689db48b49d54d38eeec727831b5fa460d39641c25.webp",
+        "alt": "tex_icon_item_dishes203.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12246
+      },
+      "href": "/food/9000302",
+      "detailUrl": "/content/v2/details/food/9000302.json.gz"
+    },
+    {
+      "id": "9000303",
+      "title": "卓越惊奇爆谷",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续350秒",
+      "body": "食用后全体角色防御力增加20，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/da9930200248204f92148e689db48b49d54d38eeec727831b5fa460d39641c25.webp",
+        "alt": "tex_icon_item_dishes203.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12246
+      },
+      "href": "/food/9000303",
+      "detailUrl": "/content/v2/details/food/9000303.json.gz"
+    },
+    {
+      "id": "9000304",
+      "title": "完美惊奇爆谷",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续375秒",
+      "body": "食用后全体角色防御力增加20，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/da9930200248204f92148e689db48b49d54d38eeec727831b5fa460d39641c25.webp",
+        "alt": "tex_icon_item_dishes203.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12246
+      },
+      "href": "/food/9000304",
+      "detailUrl": "/content/v2/details/food/9000304.json.gz"
+    },
+    {
+      "id": "9000305",
+      "title": "臻品惊奇爆谷",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续400秒",
+      "body": "食用后全体角色防御力增加20，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/da9930200248204f92148e689db48b49d54d38eeec727831b5fa460d39641c25.webp",
+        "alt": "tex_icon_item_dishes203.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12246
+      },
+      "href": "/food/9000305",
+      "detailUrl": "/content/v2/details/food/9000305.json.gz"
+    },
+    {
+      "id": "9000401",
+      "title": "普通禽肉卷饼",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加70，持续300秒",
+      "body": "食用后全体角色攻击力增加70，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d04181afa60e5c859dd7bce3d1d174ecbd25246e806569bd561510aafcb17f8d.webp",
+        "alt": "tex_icon_item_dishes204.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10100
+      },
+      "href": "/food/9000401",
+      "detailUrl": "/content/v2/details/food/9000401.json.gz"
+    },
+    {
+      "id": "9000402",
+      "title": "优质禽肉卷饼",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加70，持续325秒",
+      "body": "食用后全体角色攻击力增加70，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d04181afa60e5c859dd7bce3d1d174ecbd25246e806569bd561510aafcb17f8d.webp",
+        "alt": "tex_icon_item_dishes204.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10100
+      },
+      "href": "/food/9000402",
+      "detailUrl": "/content/v2/details/food/9000402.json.gz"
+    },
+    {
+      "id": "9000403",
+      "title": "卓越禽肉卷饼",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加70，持续350秒",
+      "body": "食用后全体角色攻击力增加70，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d04181afa60e5c859dd7bce3d1d174ecbd25246e806569bd561510aafcb17f8d.webp",
+        "alt": "tex_icon_item_dishes204.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10100
+      },
+      "href": "/food/9000403",
+      "detailUrl": "/content/v2/details/food/9000403.json.gz"
+    },
+    {
+      "id": "9000404",
+      "title": "完美禽肉卷饼",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加70，持续375秒",
+      "body": "食用后全体角色攻击力增加70，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d04181afa60e5c859dd7bce3d1d174ecbd25246e806569bd561510aafcb17f8d.webp",
+        "alt": "tex_icon_item_dishes204.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10100
+      },
+      "href": "/food/9000404",
+      "detailUrl": "/content/v2/details/food/9000404.json.gz"
+    },
+    {
+      "id": "9000405",
+      "title": "臻品禽肉卷饼",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加70，持续400秒",
+      "body": "食用后全体角色攻击力增加70，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d04181afa60e5c859dd7bce3d1d174ecbd25246e806569bd561510aafcb17f8d.webp",
+        "alt": "tex_icon_item_dishes204.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10100
+      },
+      "href": "/food/9000405",
+      "detailUrl": "/content/v2/details/food/9000405.json.gz"
+    },
+    {
+      "id": "9000601",
+      "title": "普通大块头炭烤肉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续300秒",
+      "body": "食用后全体角色攻击力增加80，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cefa5b4981f581b5ba871d2e5c37406d22a79b32d6156b825fbe48d2e6ab166e.webp",
+        "alt": "tex_icon_item_dishes06_p.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10550
+      },
+      "href": "/food/9000601",
+      "detailUrl": "/content/v2/details/food/9000601.json.gz"
+    },
+    {
+      "id": "9000602",
+      "title": "优质大块头炭烤肉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续325秒",
+      "body": "食用后全体角色攻击力增加80，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cefa5b4981f581b5ba871d2e5c37406d22a79b32d6156b825fbe48d2e6ab166e.webp",
+        "alt": "tex_icon_item_dishes06_p.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10550
+      },
+      "href": "/food/9000602",
+      "detailUrl": "/content/v2/details/food/9000602.json.gz"
+    },
+    {
+      "id": "9000603",
+      "title": "卓越大块头炭烤肉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续350秒",
+      "body": "食用后全体角色攻击力增加80，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cefa5b4981f581b5ba871d2e5c37406d22a79b32d6156b825fbe48d2e6ab166e.webp",
+        "alt": "tex_icon_item_dishes06_p.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10550
+      },
+      "href": "/food/9000603",
+      "detailUrl": "/content/v2/details/food/9000603.json.gz"
+    },
+    {
+      "id": "9000604",
+      "title": "完美大块头炭烤肉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续375秒",
+      "body": "食用后全体角色攻击力增加80，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cefa5b4981f581b5ba871d2e5c37406d22a79b32d6156b825fbe48d2e6ab166e.webp",
+        "alt": "tex_icon_item_dishes06_p.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10550
+      },
+      "href": "/food/9000604",
+      "detailUrl": "/content/v2/details/food/9000604.json.gz"
+    },
+    {
+      "id": "9000605",
+      "title": "臻品大块头炭烤肉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续400秒",
+      "body": "食用后全体角色攻击力增加80，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/cefa5b4981f581b5ba871d2e5c37406d22a79b32d6156b825fbe48d2e6ab166e.webp",
+        "alt": "tex_icon_item_dishes06_p.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10550
+      },
+      "href": "/food/9000605",
+      "detailUrl": "/content/v2/details/food/9000605.json.gz"
+    },
+    {
+      "id": "9000701",
+      "title": "普通卷卷蛋饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加50，持续300秒",
+      "body": "食用后全体角色防御力增加50，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a15aed4afdca8a093b5d9919e86bac1f52a00a420eda5c15e3fd9124b24d4f7e.webp",
+        "alt": "tex_icon_item_dishes206.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6838
+      },
+      "href": "/food/9000701",
+      "detailUrl": "/content/v2/details/food/9000701.json.gz"
+    },
+    {
+      "id": "9000702",
+      "title": "优质卷卷蛋饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加50，持续325秒",
+      "body": "食用后全体角色防御力增加50，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a15aed4afdca8a093b5d9919e86bac1f52a00a420eda5c15e3fd9124b24d4f7e.webp",
+        "alt": "tex_icon_item_dishes206.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6838
+      },
+      "href": "/food/9000702",
+      "detailUrl": "/content/v2/details/food/9000702.json.gz"
+    },
+    {
+      "id": "9000703",
+      "title": "卓越卷卷蛋饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加50，持续350秒",
+      "body": "食用后全体角色防御力增加50，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a15aed4afdca8a093b5d9919e86bac1f52a00a420eda5c15e3fd9124b24d4f7e.webp",
+        "alt": "tex_icon_item_dishes206.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6838
+      },
+      "href": "/food/9000703",
+      "detailUrl": "/content/v2/details/food/9000703.json.gz"
+    },
+    {
+      "id": "9000704",
+      "title": "完美卷卷蛋饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加50，持续375秒",
+      "body": "食用后全体角色防御力增加50，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a15aed4afdca8a093b5d9919e86bac1f52a00a420eda5c15e3fd9124b24d4f7e.webp",
+        "alt": "tex_icon_item_dishes206.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6838
+      },
+      "href": "/food/9000704",
+      "detailUrl": "/content/v2/details/food/9000704.json.gz"
+    },
+    {
+      "id": "9000705",
+      "title": "臻品卷卷蛋饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加50，持续400秒",
+      "body": "食用后全体角色防御力增加50，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a15aed4afdca8a093b5d9919e86bac1f52a00a420eda5c15e3fd9124b24d4f7e.webp",
+        "alt": "tex_icon_item_dishes206.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6838
+      },
+      "href": "/food/9000705",
+      "detailUrl": "/content/v2/details/food/9000705.json.gz"
+    },
+    {
+      "id": "9001001",
+      "title": "普通奶香薯泥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色木属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色木属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/92c7f3648fff5279e97389a912c92c5b93839028f5dfb5c3bfffeebaec3c5c7c.webp",
+        "alt": "tex_icon_item_dishes209.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8858
+      },
+      "href": "/food/9001001",
+      "detailUrl": "/content/v2/details/food/9001001.json.gz"
+    },
+    {
+      "id": "9001002",
+      "title": "优质奶香薯泥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色木属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色木属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/92c7f3648fff5279e97389a912c92c5b93839028f5dfb5c3bfffeebaec3c5c7c.webp",
+        "alt": "tex_icon_item_dishes209.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8858
+      },
+      "href": "/food/9001002",
+      "detailUrl": "/content/v2/details/food/9001002.json.gz"
+    },
+    {
+      "id": "9001003",
+      "title": "卓越奶香薯泥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色木属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色木属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/92c7f3648fff5279e97389a912c92c5b93839028f5dfb5c3bfffeebaec3c5c7c.webp",
+        "alt": "tex_icon_item_dishes209.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8858
+      },
+      "href": "/food/9001003",
+      "detailUrl": "/content/v2/details/food/9001003.json.gz"
+    },
+    {
+      "id": "9001004",
+      "title": "完美奶香薯泥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色木属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色木属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/92c7f3648fff5279e97389a912c92c5b93839028f5dfb5c3bfffeebaec3c5c7c.webp",
+        "alt": "tex_icon_item_dishes209.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8858
+      },
+      "href": "/food/9001004",
+      "detailUrl": "/content/v2/details/food/9001004.json.gz"
+    },
+    {
+      "id": "9001005",
+      "title": "臻品奶香薯泥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色木属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色木属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/92c7f3648fff5279e97389a912c92c5b93839028f5dfb5c3bfffeebaec3c5c7c.webp",
+        "alt": "tex_icon_item_dishes209.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 8858
+      },
+      "href": "/food/9001005",
+      "detailUrl": "/content/v2/details/food/9001005.json.gz"
+    },
+    {
+      "id": "9001101",
+      "title": "普通红茄汁",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加250，攻击力提升5%，持续300秒",
+      "body": "食用后全体角色攻击力增加250，攻击力提升5%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b515c653e977091393c0ec95a94ab9a7269d309af840796faa616d3cb17566c2.webp",
+        "alt": "tex_icon_item_dishes210.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10362
+      },
+      "href": "/food/9001101",
+      "detailUrl": "/content/v2/details/food/9001101.json.gz"
+    },
+    {
+      "id": "9001102",
+      "title": "优质红茄汁",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加250，攻击力提升5%，持续325秒",
+      "body": "食用后全体角色攻击力增加250，攻击力提升5%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b515c653e977091393c0ec95a94ab9a7269d309af840796faa616d3cb17566c2.webp",
+        "alt": "tex_icon_item_dishes210.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10362
+      },
+      "href": "/food/9001102",
+      "detailUrl": "/content/v2/details/food/9001102.json.gz"
+    },
+    {
+      "id": "9001103",
+      "title": "卓越红茄汁",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加250，攻击力提升5%，持续350秒",
+      "body": "食用后全体角色攻击力增加250，攻击力提升5%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b515c653e977091393c0ec95a94ab9a7269d309af840796faa616d3cb17566c2.webp",
+        "alt": "tex_icon_item_dishes210.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10362
+      },
+      "href": "/food/9001103",
+      "detailUrl": "/content/v2/details/food/9001103.json.gz"
+    },
+    {
+      "id": "9001104",
+      "title": "完美红茄汁",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加250，攻击力提升5%，持续375秒",
+      "body": "食用后全体角色攻击力增加250，攻击力提升5%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b515c653e977091393c0ec95a94ab9a7269d309af840796faa616d3cb17566c2.webp",
+        "alt": "tex_icon_item_dishes210.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10362
+      },
+      "href": "/food/9001104",
+      "detailUrl": "/content/v2/details/food/9001104.json.gz"
+    },
+    {
+      "id": "9001105",
+      "title": "臻品红茄汁",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加250，攻击力提升5%，持续400秒",
+      "body": "食用后全体角色攻击力增加250，攻击力提升5%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b515c653e977091393c0ec95a94ab9a7269d309af840796faa616d3cb17566c2.webp",
+        "alt": "tex_icon_item_dishes210.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10362
+      },
+      "href": "/food/9001105",
+      "detailUrl": "/content/v2/details/food/9001105.json.gz"
+    },
+    {
+      "id": "9001201",
+      "title": "普通茄红肉丸",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加50，超限会心率提升4%，持续300秒",
+      "body": "食用后全体角色超限强度增加50，超限会心率提升4%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/db1b1f16a36646db9237d3a6581c20dd74e007efcdbe48d4cd0b7c90ccd4fe21.webp",
+        "alt": "tex_icon_item_dishes04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11618
+      },
+      "href": "/food/9001201",
+      "detailUrl": "/content/v2/details/food/9001201.json.gz"
+    },
+    {
+      "id": "9001202",
+      "title": "优质茄红肉丸",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加50，超限会心率提升4%，持续325秒",
+      "body": "食用后全体角色超限强度增加50，超限会心率提升4%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/db1b1f16a36646db9237d3a6581c20dd74e007efcdbe48d4cd0b7c90ccd4fe21.webp",
+        "alt": "tex_icon_item_dishes04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11618
+      },
+      "href": "/food/9001202",
+      "detailUrl": "/content/v2/details/food/9001202.json.gz"
+    },
+    {
+      "id": "9001203",
+      "title": "卓越茄红肉丸",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加50，超限会心率提升4%，持续350秒",
+      "body": "食用后全体角色超限强度增加50，超限会心率提升4%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/db1b1f16a36646db9237d3a6581c20dd74e007efcdbe48d4cd0b7c90ccd4fe21.webp",
+        "alt": "tex_icon_item_dishes04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11618
+      },
+      "href": "/food/9001203",
+      "detailUrl": "/content/v2/details/food/9001203.json.gz"
+    },
+    {
+      "id": "9001204",
+      "title": "完美茄红肉丸",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加50，超限会心率提升4%，持续375秒",
+      "body": "食用后全体角色超限强度增加50，超限会心率提升4%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/db1b1f16a36646db9237d3a6581c20dd74e007efcdbe48d4cd0b7c90ccd4fe21.webp",
+        "alt": "tex_icon_item_dishes04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11618
+      },
+      "href": "/food/9001204",
+      "detailUrl": "/content/v2/details/food/9001204.json.gz"
+    },
+    {
+      "id": "9001205",
+      "title": "臻品茄红肉丸",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色超限强度增加50，超限会心率提升4%，持续400秒",
+      "body": "食用后全体角色超限强度增加50，超限会心率提升4%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/db1b1f16a36646db9237d3a6581c20dd74e007efcdbe48d4cd0b7c90ccd4fe21.webp",
+        "alt": "tex_icon_item_dishes04.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11618
+      },
+      "href": "/food/9001205",
+      "detailUrl": "/content/v2/details/food/9001205.json.gz"
+    },
+    {
+      "id": "9001401",
+      "title": "普通暖洋洋炖菜",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续300秒",
+      "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d01e2c5adc7f5db55ffc2b814c84437f38f44536f26520bc5aa9506d60791e43.webp",
+        "alt": "tex_icon_item_dishes01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11108
+      },
+      "href": "/food/9001401",
+      "detailUrl": "/content/v2/details/food/9001401.json.gz"
+    },
+    {
+      "id": "9001402",
+      "title": "优质暖洋洋炖菜",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续325秒",
+      "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d01e2c5adc7f5db55ffc2b814c84437f38f44536f26520bc5aa9506d60791e43.webp",
+        "alt": "tex_icon_item_dishes01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11108
+      },
+      "href": "/food/9001402",
+      "detailUrl": "/content/v2/details/food/9001402.json.gz"
+    },
+    {
+      "id": "9001403",
+      "title": "卓越暖洋洋炖菜",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续350秒",
+      "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d01e2c5adc7f5db55ffc2b814c84437f38f44536f26520bc5aa9506d60791e43.webp",
+        "alt": "tex_icon_item_dishes01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11108
+      },
+      "href": "/food/9001403",
+      "detailUrl": "/content/v2/details/food/9001403.json.gz"
+    },
+    {
+      "id": "9001404",
+      "title": "完美暖洋洋炖菜",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续375秒",
+      "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d01e2c5adc7f5db55ffc2b814c84437f38f44536f26520bc5aa9506d60791e43.webp",
+        "alt": "tex_icon_item_dishes01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11108
+      },
+      "href": "/food/9001404",
+      "detailUrl": "/content/v2/details/food/9001404.json.gz"
+    },
+    {
+      "id": "9001405",
+      "title": "臻品暖洋洋炖菜",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续400秒",
+      "body": "食用后全体角色暴击率提升10%，暴击伤害提升20%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d01e2c5adc7f5db55ffc2b814c84437f38f44536f26520bc5aa9506d60791e43.webp",
+        "alt": "tex_icon_item_dishes01.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11108
+      },
+      "href": "/food/9001405",
+      "detailUrl": "/content/v2/details/food/9001405.json.gz"
+    },
+    {
+      "id": "9001501",
+      "title": "普通红烩肉排",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击率提升6%，持续300秒",
+      "body": "食用后全体角色暴击率提升6%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a40129841c644b52fff7746203fb083572347c72e2638d55959ca92f45f698.webp",
+        "alt": "tex_icon_item_dishes211.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9930
+      },
+      "href": "/food/9001501",
+      "detailUrl": "/content/v2/details/food/9001501.json.gz"
+    },
+    {
+      "id": "9001502",
+      "title": "优质红烩肉排",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击率提升6%，持续325秒",
+      "body": "食用后全体角色暴击率提升6%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a40129841c644b52fff7746203fb083572347c72e2638d55959ca92f45f698.webp",
+        "alt": "tex_icon_item_dishes211.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9930
+      },
+      "href": "/food/9001502",
+      "detailUrl": "/content/v2/details/food/9001502.json.gz"
+    },
+    {
+      "id": "9001503",
+      "title": "卓越红烩肉排",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击率提升6%，持续350秒",
+      "body": "食用后全体角色暴击率提升6%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a40129841c644b52fff7746203fb083572347c72e2638d55959ca92f45f698.webp",
+        "alt": "tex_icon_item_dishes211.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9930
+      },
+      "href": "/food/9001503",
+      "detailUrl": "/content/v2/details/food/9001503.json.gz"
+    },
+    {
+      "id": "9001504",
+      "title": "完美红烩肉排",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击率提升6%，持续375秒",
+      "body": "食用后全体角色暴击率提升6%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a40129841c644b52fff7746203fb083572347c72e2638d55959ca92f45f698.webp",
+        "alt": "tex_icon_item_dishes211.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9930
+      },
+      "href": "/food/9001504",
+      "detailUrl": "/content/v2/details/food/9001504.json.gz"
+    },
+    {
+      "id": "9001505",
+      "title": "臻品红烩肉排",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击率提升6%，持续400秒",
+      "body": "食用后全体角色暴击率提升6%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a40129841c644b52fff7746203fb083572347c72e2638d55959ca92f45f698.webp",
+        "alt": "tex_icon_item_dishes211.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9930
+      },
+      "href": "/food/9001505",
+      "detailUrl": "/content/v2/details/food/9001505.json.gz"
+    },
+    {
+      "id": "9001601",
+      "title": "普通新月炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暗属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色暗属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/f7408422b842e543dab00836442da07d7b001cb3b9e8b46648325acfda7cd7dd.webp",
+        "alt": "tex_icon_item_dishes212.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11110
+      },
+      "href": "/food/9001601",
+      "detailUrl": "/content/v2/details/food/9001601.json.gz"
+    },
+    {
+      "id": "9001602",
+      "title": "优质新月炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暗属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色暗属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/f7408422b842e543dab00836442da07d7b001cb3b9e8b46648325acfda7cd7dd.webp",
+        "alt": "tex_icon_item_dishes212.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11110
+      },
+      "href": "/food/9001602",
+      "detailUrl": "/content/v2/details/food/9001602.json.gz"
+    },
+    {
+      "id": "9001603",
+      "title": "卓越新月炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暗属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色暗属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/f7408422b842e543dab00836442da07d7b001cb3b9e8b46648325acfda7cd7dd.webp",
+        "alt": "tex_icon_item_dishes212.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11110
+      },
+      "href": "/food/9001603",
+      "detailUrl": "/content/v2/details/food/9001603.json.gz"
+    },
+    {
+      "id": "9001604",
+      "title": "完美新月炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暗属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色暗属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/f7408422b842e543dab00836442da07d7b001cb3b9e8b46648325acfda7cd7dd.webp",
+        "alt": "tex_icon_item_dishes212.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11110
+      },
+      "href": "/food/9001604",
+      "detailUrl": "/content/v2/details/food/9001604.json.gz"
+    },
+    {
+      "id": "9001605",
+      "title": "臻品新月炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暗属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色暗属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/f7408422b842e543dab00836442da07d7b001cb3b9e8b46648325acfda7cd7dd.webp",
+        "alt": "tex_icon_item_dishes212.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11110
+      },
+      "href": "/food/9001605",
+      "detailUrl": "/content/v2/details/food/9001605.json.gz"
+    },
+    {
+      "id": "9001701",
+      "title": "普通狼牙月薯",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限强度增加72，持续300秒",
+      "body": "食用后全体角色超限强度增加72，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/05f943f4841c6a35db7f17ccf48b3f7809bfc7a9e751d9ccfed9e067bdfeedfe.webp",
+        "alt": "tex_icon_item_dishes213.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11616
+      },
+      "href": "/food/9001701",
+      "detailUrl": "/content/v2/details/food/9001701.json.gz"
+    },
+    {
+      "id": "9001702",
+      "title": "优质狼牙月薯",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限强度增加72，持续325秒",
+      "body": "食用后全体角色超限强度增加72，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/05f943f4841c6a35db7f17ccf48b3f7809bfc7a9e751d9ccfed9e067bdfeedfe.webp",
+        "alt": "tex_icon_item_dishes213.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11616
+      },
+      "href": "/food/9001702",
+      "detailUrl": "/content/v2/details/food/9001702.json.gz"
+    },
+    {
+      "id": "9001703",
+      "title": "卓越狼牙月薯",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限强度增加72，持续350秒",
+      "body": "食用后全体角色超限强度增加72，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/05f943f4841c6a35db7f17ccf48b3f7809bfc7a9e751d9ccfed9e067bdfeedfe.webp",
+        "alt": "tex_icon_item_dishes213.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11616
+      },
+      "href": "/food/9001703",
+      "detailUrl": "/content/v2/details/food/9001703.json.gz"
+    },
+    {
+      "id": "9001704",
+      "title": "完美狼牙月薯",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限强度增加72，持续375秒",
+      "body": "食用后全体角色超限强度增加72，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/05f943f4841c6a35db7f17ccf48b3f7809bfc7a9e751d9ccfed9e067bdfeedfe.webp",
+        "alt": "tex_icon_item_dishes213.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11616
+      },
+      "href": "/food/9001704",
+      "detailUrl": "/content/v2/details/food/9001704.json.gz"
+    },
+    {
+      "id": "9001705",
+      "title": "臻品狼牙月薯",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限强度增加72，持续400秒",
+      "body": "食用后全体角色超限强度增加72，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/05f943f4841c6a35db7f17ccf48b3f7809bfc7a9e751d9ccfed9e067bdfeedfe.webp",
+        "alt": "tex_icon_item_dishes213.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11616
+      },
+      "href": "/food/9001705",
+      "detailUrl": "/content/v2/details/food/9001705.json.gz"
+    },
+    {
+      "id": "9001801",
+      "title": "普通夏露露风味烤串",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力提升10%，持续300秒",
+      "body": "食用后全体角色攻击力提升10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/377a309d346db41c815b0ae81ac0ff91d3d7e87e158cac98c57c99f499140b68.webp",
+        "alt": "tex_icon_item_dishes28.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11876
+      },
+      "href": "/food/9001801",
+      "detailUrl": "/content/v2/details/food/9001801.json.gz"
+    },
+    {
+      "id": "9001802",
+      "title": "优质夏露露风味烤串",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力提升10%，持续325秒",
+      "body": "食用后全体角色攻击力提升10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/377a309d346db41c815b0ae81ac0ff91d3d7e87e158cac98c57c99f499140b68.webp",
+        "alt": "tex_icon_item_dishes28.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11876
+      },
+      "href": "/food/9001802",
+      "detailUrl": "/content/v2/details/food/9001802.json.gz"
+    },
+    {
+      "id": "9001803",
+      "title": "卓越夏露露风味烤串",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力提升10%，持续350秒",
+      "body": "食用后全体角色攻击力提升10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/377a309d346db41c815b0ae81ac0ff91d3d7e87e158cac98c57c99f499140b68.webp",
+        "alt": "tex_icon_item_dishes28.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11876
+      },
+      "href": "/food/9001803",
+      "detailUrl": "/content/v2/details/food/9001803.json.gz"
+    },
+    {
+      "id": "9001804",
+      "title": "完美夏露露风味烤串",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力提升10%，持续375秒",
+      "body": "食用后全体角色攻击力提升10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/377a309d346db41c815b0ae81ac0ff91d3d7e87e158cac98c57c99f499140b68.webp",
+        "alt": "tex_icon_item_dishes28.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11876
+      },
+      "href": "/food/9001804",
+      "detailUrl": "/content/v2/details/food/9001804.json.gz"
+    },
+    {
+      "id": "9001805",
+      "title": "臻品夏露露风味烤串",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力提升10%，持续400秒",
+      "body": "食用后全体角色攻击力提升10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/377a309d346db41c815b0ae81ac0ff91d3d7e87e158cac98c57c99f499140b68.webp",
+        "alt": "tex_icon_item_dishes28.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11876
+      },
+      "href": "/food/9001805",
+      "detailUrl": "/content/v2/details/food/9001805.json.gz"
+    },
+    {
+      "id": "9002101",
+      "title": "普通甘味酱菜",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升8%，持续300秒",
+      "body": "食用后全体角色治疗效果提升8%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/bc090bd98126fd7f80a181bda6536c0468495158a469bfc57fddb7e3204b9711.webp",
+        "alt": "tex_icon_item_dishes216.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11070
+      },
+      "href": "/food/9002101",
+      "detailUrl": "/content/v2/details/food/9002101.json.gz"
+    },
+    {
+      "id": "9002102",
+      "title": "优质甘味酱菜",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升8%，持续325秒",
+      "body": "食用后全体角色治疗效果提升8%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/bc090bd98126fd7f80a181bda6536c0468495158a469bfc57fddb7e3204b9711.webp",
+        "alt": "tex_icon_item_dishes216.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11070
+      },
+      "href": "/food/9002102",
+      "detailUrl": "/content/v2/details/food/9002102.json.gz"
+    },
+    {
+      "id": "9002103",
+      "title": "卓越甘味酱菜",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升8%，持续350秒",
+      "body": "食用后全体角色治疗效果提升8%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/bc090bd98126fd7f80a181bda6536c0468495158a469bfc57fddb7e3204b9711.webp",
+        "alt": "tex_icon_item_dishes216.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11070
+      },
+      "href": "/food/9002103",
+      "detailUrl": "/content/v2/details/food/9002103.json.gz"
+    },
+    {
+      "id": "9002104",
+      "title": "完美甘味酱菜",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升8%，持续375秒",
+      "body": "食用后全体角色治疗效果提升8%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/bc090bd98126fd7f80a181bda6536c0468495158a469bfc57fddb7e3204b9711.webp",
+        "alt": "tex_icon_item_dishes216.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11070
+      },
+      "href": "/food/9002104",
+      "detailUrl": "/content/v2/details/food/9002104.json.gz"
+    },
+    {
+      "id": "9002105",
+      "title": "臻品甘味酱菜",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升8%，持续400秒",
+      "body": "食用后全体角色治疗效果提升8%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/bc090bd98126fd7f80a181bda6536c0468495158a469bfc57fddb7e3204b9711.webp",
+        "alt": "tex_icon_item_dishes216.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11070
+      },
+      "href": "/food/9002105",
+      "detailUrl": "/content/v2/details/food/9002105.json.gz"
+    },
+    {
+      "id": "9002401",
+      "title": "普通浓郁茄汁烩面",
+      "subtitle": "生存 · 4星",
+      "summary": "食用后全体角色防御力增加40，防御力提升20%，持续300秒",
+      "body": "食用后全体角色防御力增加40，防御力提升20%，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d40c17461f5c88a933bf3868749802a6a1f74bd631fba32f53020e77083bc3dc.webp",
+        "alt": "tex_icon_item_dishes218.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11184
+      },
+      "href": "/food/9002401",
+      "detailUrl": "/content/v2/details/food/9002401.json.gz"
+    },
+    {
+      "id": "9002402",
+      "title": "优质浓郁茄汁烩面",
+      "subtitle": "生存 · 4星",
+      "summary": "食用后全体角色防御力增加40，防御力提升20%，持续325秒",
+      "body": "食用后全体角色防御力增加40，防御力提升20%，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d40c17461f5c88a933bf3868749802a6a1f74bd631fba32f53020e77083bc3dc.webp",
+        "alt": "tex_icon_item_dishes218.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11184
+      },
+      "href": "/food/9002402",
+      "detailUrl": "/content/v2/details/food/9002402.json.gz"
+    },
+    {
+      "id": "9002403",
+      "title": "卓越浓郁茄汁烩面",
+      "subtitle": "生存 · 4星",
+      "summary": "食用后全体角色防御力增加40，防御力提升20%，持续350秒",
+      "body": "食用后全体角色防御力增加40，防御力提升20%，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d40c17461f5c88a933bf3868749802a6a1f74bd631fba32f53020e77083bc3dc.webp",
+        "alt": "tex_icon_item_dishes218.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11184
+      },
+      "href": "/food/9002403",
+      "detailUrl": "/content/v2/details/food/9002403.json.gz"
+    },
+    {
+      "id": "9002404",
+      "title": "完美浓郁茄汁烩面",
+      "subtitle": "生存 · 4星",
+      "summary": "食用后全体角色防御力增加40，防御力提升20%，持续375秒",
+      "body": "食用后全体角色防御力增加40，防御力提升20%，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d40c17461f5c88a933bf3868749802a6a1f74bd631fba32f53020e77083bc3dc.webp",
+        "alt": "tex_icon_item_dishes218.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11184
+      },
+      "href": "/food/9002404",
+      "detailUrl": "/content/v2/details/food/9002404.json.gz"
+    },
+    {
+      "id": "9002405",
+      "title": "臻品浓郁茄汁烩面",
+      "subtitle": "生存 · 4星",
+      "summary": "食用后全体角色防御力增加40，防御力提升20%，持续400秒",
+      "body": "食用后全体角色防御力增加40，防御力提升20%，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/d40c17461f5c88a933bf3868749802a6a1f74bd631fba32f53020e77083bc3dc.webp",
+        "alt": "tex_icon_item_dishes218.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11184
+      },
+      "href": "/food/9002405",
+      "detailUrl": "/content/v2/details/food/9002405.json.gz"
+    },
+    {
+      "id": "9002501",
+      "title": "普通红萝排骨汤",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率提升4%，持续300秒",
+      "body": "食用后全体角色暴击率提升4%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b21bbd26a3d5c2dbaae9be297504b075a00f381faf769b008a8ef30d707fdd02.webp",
+        "alt": "tex_icon_item_dishes219.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11880
+      },
+      "href": "/food/9002501",
+      "detailUrl": "/content/v2/details/food/9002501.json.gz"
+    },
+    {
+      "id": "9002502",
+      "title": "优质红萝排骨汤",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率提升4%，持续325秒",
+      "body": "食用后全体角色暴击率提升4%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b21bbd26a3d5c2dbaae9be297504b075a00f381faf769b008a8ef30d707fdd02.webp",
+        "alt": "tex_icon_item_dishes219.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11880
+      },
+      "href": "/food/9002502",
+      "detailUrl": "/content/v2/details/food/9002502.json.gz"
+    },
+    {
+      "id": "9002503",
+      "title": "卓越红萝排骨汤",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率提升4%，持续350秒",
+      "body": "食用后全体角色暴击率提升4%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b21bbd26a3d5c2dbaae9be297504b075a00f381faf769b008a8ef30d707fdd02.webp",
+        "alt": "tex_icon_item_dishes219.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11880
+      },
+      "href": "/food/9002503",
+      "detailUrl": "/content/v2/details/food/9002503.json.gz"
+    },
+    {
+      "id": "9002504",
+      "title": "完美红萝排骨汤",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率提升4%，持续375秒",
+      "body": "食用后全体角色暴击率提升4%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b21bbd26a3d5c2dbaae9be297504b075a00f381faf769b008a8ef30d707fdd02.webp",
+        "alt": "tex_icon_item_dishes219.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11880
+      },
+      "href": "/food/9002504",
+      "detailUrl": "/content/v2/details/food/9002504.json.gz"
+    },
+    {
+      "id": "9002505",
+      "title": "臻品红萝排骨汤",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色暴击率提升4%，持续400秒",
+      "body": "食用后全体角色暴击率提升4%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b21bbd26a3d5c2dbaae9be297504b075a00f381faf769b008a8ef30d707fdd02.webp",
+        "alt": "tex_icon_item_dishes219.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11880
+      },
+      "href": "/food/9002505",
+      "detailUrl": "/content/v2/details/food/9002505.json.gz"
+    },
+    {
+      "id": "9002601",
+      "title": "普通金麦腿扒千层",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色超限强度增加100，超限会心率提升8%，持续300秒",
+      "body": "食用后全体角色超限强度增加100，超限会心率提升8%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c07662ac1ad7106ab027dea23b590977a7daa30f0d1e5580dc754af39a23937d.webp",
+        "alt": "tex_icon_item_dishes220.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11422
+      },
+      "href": "/food/9002601",
+      "detailUrl": "/content/v2/details/food/9002601.json.gz"
+    },
+    {
+      "id": "9002602",
+      "title": "优质金麦腿扒千层",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色超限强度增加100，超限会心率提升8%，持续325秒",
+      "body": "食用后全体角色超限强度增加100，超限会心率提升8%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c07662ac1ad7106ab027dea23b590977a7daa30f0d1e5580dc754af39a23937d.webp",
+        "alt": "tex_icon_item_dishes220.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11422
+      },
+      "href": "/food/9002602",
+      "detailUrl": "/content/v2/details/food/9002602.json.gz"
+    },
+    {
+      "id": "9002603",
+      "title": "卓越金麦腿扒千层",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色超限强度增加100，超限会心率提升8%，持续350秒",
+      "body": "食用后全体角色超限强度增加100，超限会心率提升8%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c07662ac1ad7106ab027dea23b590977a7daa30f0d1e5580dc754af39a23937d.webp",
+        "alt": "tex_icon_item_dishes220.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11422
+      },
+      "href": "/food/9002603",
+      "detailUrl": "/content/v2/details/food/9002603.json.gz"
+    },
+    {
+      "id": "9002604",
+      "title": "完美金麦腿扒千层",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色超限强度增加100，超限会心率提升8%，持续375秒",
+      "body": "食用后全体角色超限强度增加100，超限会心率提升8%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c07662ac1ad7106ab027dea23b590977a7daa30f0d1e5580dc754af39a23937d.webp",
+        "alt": "tex_icon_item_dishes220.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11422
+      },
+      "href": "/food/9002604",
+      "detailUrl": "/content/v2/details/food/9002604.json.gz"
+    },
+    {
+      "id": "9002605",
+      "title": "臻品金麦腿扒千层",
+      "subtitle": "战斗 · 5星",
+      "summary": "食用后全体角色超限强度增加100，超限会心率提升8%，持续400秒",
+      "body": "食用后全体角色超限强度增加100，超限会心率提升8%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "5星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c07662ac1ad7106ab027dea23b590977a7daa30f0d1e5580dc754af39a23937d.webp",
+        "alt": "tex_icon_item_dishes220.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11422
+      },
+      "href": "/food/9002605",
+      "detailUrl": "/content/v2/details/food/9002605.json.gz"
+    },
+    {
+      "id": "9002701",
+      "title": "普通蛋烧满味",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色风属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色风属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2a5ca52b34b5f4ea88a75b74becb154f9a0355ab3f17e1dac32c8717a9d9b966.webp",
+        "alt": "tex_icon_item_dishes221.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9286
+      },
+      "href": "/food/9002701",
+      "detailUrl": "/content/v2/details/food/9002701.json.gz"
+    },
+    {
+      "id": "9002702",
+      "title": "优质蛋烧满味",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色风属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色风属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2a5ca52b34b5f4ea88a75b74becb154f9a0355ab3f17e1dac32c8717a9d9b966.webp",
+        "alt": "tex_icon_item_dishes221.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9286
+      },
+      "href": "/food/9002702",
+      "detailUrl": "/content/v2/details/food/9002702.json.gz"
+    },
+    {
+      "id": "9002703",
+      "title": "卓越蛋烧满味",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色风属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色风属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2a5ca52b34b5f4ea88a75b74becb154f9a0355ab3f17e1dac32c8717a9d9b966.webp",
+        "alt": "tex_icon_item_dishes221.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9286
+      },
+      "href": "/food/9002703",
+      "detailUrl": "/content/v2/details/food/9002703.json.gz"
+    },
+    {
+      "id": "9002704",
+      "title": "完美蛋烧满味",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色风属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色风属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2a5ca52b34b5f4ea88a75b74becb154f9a0355ab3f17e1dac32c8717a9d9b966.webp",
+        "alt": "tex_icon_item_dishes221.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9286
+      },
+      "href": "/food/9002704",
+      "detailUrl": "/content/v2/details/food/9002704.json.gz"
+    },
+    {
+      "id": "9002705",
+      "title": "臻品蛋烧满味",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色风属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色风属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2a5ca52b34b5f4ea88a75b74becb154f9a0355ab3f17e1dac32c8717a9d9b966.webp",
+        "alt": "tex_icon_item_dishes221.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9286
+      },
+      "href": "/food/9002705",
+      "detailUrl": "/content/v2/details/food/9002705.json.gz"
+    },
+    {
+      "id": "9002901",
+      "title": "普通小份波波饼",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升3%，持续300秒",
+      "body": "食用后全体角色治疗效果提升3%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b897937fc01bb1b3f7e135eb9af6bbac49ad7b6bd157f80e26d484fe4e9990bc.webp",
+        "alt": "tex_icon_item_dishes901.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6862
+      },
+      "href": "/food/9002901",
+      "detailUrl": "/content/v2/details/food/9002901.json.gz"
+    },
+    {
+      "id": "9002902",
+      "title": "优质小份波波饼",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升3%，持续325秒",
+      "body": "食用后全体角色治疗效果提升3%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b897937fc01bb1b3f7e135eb9af6bbac49ad7b6bd157f80e26d484fe4e9990bc.webp",
+        "alt": "tex_icon_item_dishes901.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6862
+      },
+      "href": "/food/9002902",
+      "detailUrl": "/content/v2/details/food/9002902.json.gz"
+    },
+    {
+      "id": "9002903",
+      "title": "卓越小份波波饼",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升3%，持续350秒",
+      "body": "食用后全体角色治疗效果提升3%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b897937fc01bb1b3f7e135eb9af6bbac49ad7b6bd157f80e26d484fe4e9990bc.webp",
+        "alt": "tex_icon_item_dishes901.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6862
+      },
+      "href": "/food/9002903",
+      "detailUrl": "/content/v2/details/food/9002903.json.gz"
+    },
+    {
+      "id": "9002904",
+      "title": "完美小份波波饼",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升3%，持续375秒",
+      "body": "食用后全体角色治疗效果提升3%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b897937fc01bb1b3f7e135eb9af6bbac49ad7b6bd157f80e26d484fe4e9990bc.webp",
+        "alt": "tex_icon_item_dishes901.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6862
+      },
+      "href": "/food/9002904",
+      "detailUrl": "/content/v2/details/food/9002904.json.gz"
+    },
+    {
+      "id": "9002905",
+      "title": "臻品小份波波饼",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升3%，持续400秒",
+      "body": "食用后全体角色治疗效果提升3%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/b897937fc01bb1b3f7e135eb9af6bbac49ad7b6bd157f80e26d484fe4e9990bc.webp",
+        "alt": "tex_icon_item_dishes901.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 6862
+      },
+      "href": "/food/9002905",
+      "detailUrl": "/content/v2/details/food/9002905.json.gz"
+    },
+    {
+      "id": "9003001",
+      "title": "普通清爽沙拉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续300秒",
+      "body": "食用后全体角色攻击力增加80，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/647cbe09784349aaf1baad0cb03adbd3e155767e5bdea940e092f553e1ca7af8.webp",
+        "alt": "tex_icon_item_dishes223.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11506
+      },
+      "href": "/food/9003001",
+      "detailUrl": "/content/v2/details/food/9003001.json.gz"
+    },
+    {
+      "id": "9003002",
+      "title": "优质清爽沙拉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续325秒",
+      "body": "食用后全体角色攻击力增加80，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/647cbe09784349aaf1baad0cb03adbd3e155767e5bdea940e092f553e1ca7af8.webp",
+        "alt": "tex_icon_item_dishes223.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11506
+      },
+      "href": "/food/9003002",
+      "detailUrl": "/content/v2/details/food/9003002.json.gz"
+    },
+    {
+      "id": "9003003",
+      "title": "卓越清爽沙拉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续350秒",
+      "body": "食用后全体角色攻击力增加80，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/647cbe09784349aaf1baad0cb03adbd3e155767e5bdea940e092f553e1ca7af8.webp",
+        "alt": "tex_icon_item_dishes223.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11506
+      },
+      "href": "/food/9003003",
+      "detailUrl": "/content/v2/details/food/9003003.json.gz"
+    },
+    {
+      "id": "9003004",
+      "title": "完美清爽沙拉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续375秒",
+      "body": "食用后全体角色攻击力增加80，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/647cbe09784349aaf1baad0cb03adbd3e155767e5bdea940e092f553e1ca7af8.webp",
+        "alt": "tex_icon_item_dishes223.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11506
+      },
+      "href": "/food/9003004",
+      "detailUrl": "/content/v2/details/food/9003004.json.gz"
+    },
+    {
+      "id": "9003005",
+      "title": "臻品清爽沙拉",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加80，持续400秒",
+      "body": "食用后全体角色攻击力增加80，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/647cbe09784349aaf1baad0cb03adbd3e155767e5bdea940e092f553e1ca7af8.webp",
+        "alt": "tex_icon_item_dishes223.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11506
+      },
+      "href": "/food/9003005",
+      "detailUrl": "/content/v2/details/food/9003005.json.gz"
+    },
+    {
+      "id": "9003101",
+      "title": "普通风拂麦田",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限会心率提升5%，持续300秒",
+      "body": "食用后全体角色超限会心率提升5%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2090000e7b1d43fd0f973c128159f633bd9b62e1da5680d4bcd2f17a74308b96.webp",
+        "alt": "tex_icon_item_dishes224.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12500
+      },
+      "href": "/food/9003101",
+      "detailUrl": "/content/v2/details/food/9003101.json.gz"
+    },
+    {
+      "id": "9003102",
+      "title": "优质风拂麦田",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限会心率提升5%，持续325秒",
+      "body": "食用后全体角色超限会心率提升5%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2090000e7b1d43fd0f973c128159f633bd9b62e1da5680d4bcd2f17a74308b96.webp",
+        "alt": "tex_icon_item_dishes224.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12500
+      },
+      "href": "/food/9003102",
+      "detailUrl": "/content/v2/details/food/9003102.json.gz"
+    },
+    {
+      "id": "9003103",
+      "title": "卓越风拂麦田",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限会心率提升5%，持续350秒",
+      "body": "食用后全体角色超限会心率提升5%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2090000e7b1d43fd0f973c128159f633bd9b62e1da5680d4bcd2f17a74308b96.webp",
+        "alt": "tex_icon_item_dishes224.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12500
+      },
+      "href": "/food/9003103",
+      "detailUrl": "/content/v2/details/food/9003103.json.gz"
+    },
+    {
+      "id": "9003104",
+      "title": "完美风拂麦田",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限会心率提升5%，持续375秒",
+      "body": "食用后全体角色超限会心率提升5%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2090000e7b1d43fd0f973c128159f633bd9b62e1da5680d4bcd2f17a74308b96.webp",
+        "alt": "tex_icon_item_dishes224.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12500
+      },
+      "href": "/food/9003104",
+      "detailUrl": "/content/v2/details/food/9003104.json.gz"
+    },
+    {
+      "id": "9003105",
+      "title": "臻品风拂麦田",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色超限会心率提升5%，持续400秒",
+      "body": "食用后全体角色超限会心率提升5%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/2090000e7b1d43fd0f973c128159f633bd9b62e1da5680d4bcd2f17a74308b96.webp",
+        "alt": "tex_icon_item_dishes224.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12500
+      },
+      "href": "/food/9003105",
+      "detailUrl": "/content/v2/details/food/9003105.json.gz"
+    },
+    {
+      "id": "9003201",
+      "title": "普通丰获恩典",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续300秒",
+      "body": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4d66f03f51410f602bfa809f26127e570c67162c78d0bc143e51b9428b721517.webp",
+        "alt": "tex_icon_item_dishes225.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9674
+      },
+      "href": "/food/9003201",
+      "detailUrl": "/content/v2/details/food/9003201.json.gz"
+    },
+    {
+      "id": "9003202",
+      "title": "优质丰获恩典",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续325秒",
+      "body": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4d66f03f51410f602bfa809f26127e570c67162c78d0bc143e51b9428b721517.webp",
+        "alt": "tex_icon_item_dishes225.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9674
+      },
+      "href": "/food/9003202",
+      "detailUrl": "/content/v2/details/food/9003202.json.gz"
+    },
+    {
+      "id": "9003203",
+      "title": "卓越丰获恩典",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续350秒",
+      "body": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4d66f03f51410f602bfa809f26127e570c67162c78d0bc143e51b9428b721517.webp",
+        "alt": "tex_icon_item_dishes225.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9674
+      },
+      "href": "/food/9003203",
+      "detailUrl": "/content/v2/details/food/9003203.json.gz"
+    },
+    {
+      "id": "9003204",
+      "title": "完美丰获恩典",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续375秒",
+      "body": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4d66f03f51410f602bfa809f26127e570c67162c78d0bc143e51b9428b721517.webp",
+        "alt": "tex_icon_item_dishes225.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9674
+      },
+      "href": "/food/9003204",
+      "detailUrl": "/content/v2/details/food/9003204.json.gz"
+    },
+    {
+      "id": "9003205",
+      "title": "臻品丰获恩典",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续400秒",
+      "body": "食用后全体角色暴击率提升5%，暴击伤害提升10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/4d66f03f51410f602bfa809f26127e570c67162c78d0bc143e51b9428b721517.webp",
+        "alt": "tex_icon_item_dishes225.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9674
+      },
+      "href": "/food/9003205",
+      "detailUrl": "/content/v2/details/food/9003205.json.gz"
+    },
+    {
+      "id": "9003301",
+      "title": "普通南瓜杰克蛋糕",
+      "subtitle": "饱腹 · 4星",
+      "summary": "食用后全体角色防御力增加30，治疗效果提升25%，持续300秒",
+      "body": "食用后全体角色防御力增加30，治疗效果提升25%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/972902adf35b149571ae5d8de3f1fdd2062186a5efa5da1e8c9457208fa31fe9.webp",
+        "alt": "tex_icon_item_dishes226.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13946
+      },
+      "href": "/food/9003301",
+      "detailUrl": "/content/v2/details/food/9003301.json.gz"
+    },
+    {
+      "id": "9003302",
+      "title": "优质南瓜杰克蛋糕",
+      "subtitle": "饱腹 · 4星",
+      "summary": "食用后全体角色防御力增加30，治疗效果提升25%，持续325秒",
+      "body": "食用后全体角色防御力增加30，治疗效果提升25%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/972902adf35b149571ae5d8de3f1fdd2062186a5efa5da1e8c9457208fa31fe9.webp",
+        "alt": "tex_icon_item_dishes226.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13946
+      },
+      "href": "/food/9003302",
+      "detailUrl": "/content/v2/details/food/9003302.json.gz"
+    },
+    {
+      "id": "9003303",
+      "title": "卓越南瓜杰克蛋糕",
+      "subtitle": "饱腹 · 4星",
+      "summary": "食用后全体角色防御力增加30，治疗效果提升25%，持续350秒",
+      "body": "食用后全体角色防御力增加30，治疗效果提升25%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/972902adf35b149571ae5d8de3f1fdd2062186a5efa5da1e8c9457208fa31fe9.webp",
+        "alt": "tex_icon_item_dishes226.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13946
+      },
+      "href": "/food/9003303",
+      "detailUrl": "/content/v2/details/food/9003303.json.gz"
+    },
+    {
+      "id": "9003304",
+      "title": "完美南瓜杰克蛋糕",
+      "subtitle": "饱腹 · 4星",
+      "summary": "食用后全体角色防御力增加30，治疗效果提升25%，持续375秒",
+      "body": "食用后全体角色防御力增加30，治疗效果提升25%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/972902adf35b149571ae5d8de3f1fdd2062186a5efa5da1e8c9457208fa31fe9.webp",
+        "alt": "tex_icon_item_dishes226.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13946
+      },
+      "href": "/food/9003304",
+      "detailUrl": "/content/v2/details/food/9003304.json.gz"
+    },
+    {
+      "id": "9003305",
+      "title": "臻品南瓜杰克蛋糕",
+      "subtitle": "饱腹 · 4星",
+      "summary": "食用后全体角色防御力增加30，治疗效果提升25%，持续400秒",
+      "body": "食用后全体角色防御力增加30，治疗效果提升25%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/972902adf35b149571ae5d8de3f1fdd2062186a5efa5da1e8c9457208fa31fe9.webp",
+        "alt": "tex_icon_item_dishes226.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13946
+      },
+      "href": "/food/9003305",
+      "detailUrl": "/content/v2/details/food/9003305.json.gz"
+    },
+    {
+      "id": "9003401",
+      "title": "普通浮浮云朵糖",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升10%，持续300秒",
+      "body": "食用后全体角色治疗效果提升10%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/36d7088edfa028d6de964cb821851caa0bfc3b935ca04e8cc03b12bf3daa00ed.webp",
+        "alt": "tex_icon_item_dishes227.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13846
+      },
+      "href": "/food/9003401",
+      "detailUrl": "/content/v2/details/food/9003401.json.gz"
+    },
+    {
+      "id": "9003402",
+      "title": "优质浮浮云朵糖",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升10%，持续325秒",
+      "body": "食用后全体角色治疗效果提升10%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/36d7088edfa028d6de964cb821851caa0bfc3b935ca04e8cc03b12bf3daa00ed.webp",
+        "alt": "tex_icon_item_dishes227.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13846
+      },
+      "href": "/food/9003402",
+      "detailUrl": "/content/v2/details/food/9003402.json.gz"
+    },
+    {
+      "id": "9003403",
+      "title": "卓越浮浮云朵糖",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升10%，持续350秒",
+      "body": "食用后全体角色治疗效果提升10%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/36d7088edfa028d6de964cb821851caa0bfc3b935ca04e8cc03b12bf3daa00ed.webp",
+        "alt": "tex_icon_item_dishes227.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13846
+      },
+      "href": "/food/9003403",
+      "detailUrl": "/content/v2/details/food/9003403.json.gz"
+    },
+    {
+      "id": "9003404",
+      "title": "完美浮浮云朵糖",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升10%，持续375秒",
+      "body": "食用后全体角色治疗效果提升10%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/36d7088edfa028d6de964cb821851caa0bfc3b935ca04e8cc03b12bf3daa00ed.webp",
+        "alt": "tex_icon_item_dishes227.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13846
+      },
+      "href": "/food/9003404",
+      "detailUrl": "/content/v2/details/food/9003404.json.gz"
+    },
+    {
+      "id": "9003405",
+      "title": "臻品浮浮云朵糖",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升10%，持续400秒",
+      "body": "食用后全体角色治疗效果提升10%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/36d7088edfa028d6de964cb821851caa0bfc3b935ca04e8cc03b12bf3daa00ed.webp",
+        "alt": "tex_icon_item_dishes227.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13846
+      },
+      "href": "/food/9003405",
+      "detailUrl": "/content/v2/details/food/9003405.json.gz"
+    },
+    {
+      "id": "9003501",
+      "title": "普通秋日田园派",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色冰属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色冰属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0ed3ca0ed581fa157c4f5cf9e382fcb0a7dfea417fe4447987d730e97e37c51f.webp",
+        "alt": "tex_icon_item_dishes228.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12644
+      },
+      "href": "/food/9003501",
+      "detailUrl": "/content/v2/details/food/9003501.json.gz"
+    },
+    {
+      "id": "9003502",
+      "title": "优质秋日田园派",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色冰属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色冰属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0ed3ca0ed581fa157c4f5cf9e382fcb0a7dfea417fe4447987d730e97e37c51f.webp",
+        "alt": "tex_icon_item_dishes228.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12644
+      },
+      "href": "/food/9003502",
+      "detailUrl": "/content/v2/details/food/9003502.json.gz"
+    },
+    {
+      "id": "9003503",
+      "title": "卓越秋日田园派",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色冰属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色冰属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0ed3ca0ed581fa157c4f5cf9e382fcb0a7dfea417fe4447987d730e97e37c51f.webp",
+        "alt": "tex_icon_item_dishes228.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12644
+      },
+      "href": "/food/9003503",
+      "detailUrl": "/content/v2/details/food/9003503.json.gz"
+    },
+    {
+      "id": "9003504",
+      "title": "完美秋日田园派",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色冰属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色冰属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0ed3ca0ed581fa157c4f5cf9e382fcb0a7dfea417fe4447987d730e97e37c51f.webp",
+        "alt": "tex_icon_item_dishes228.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12644
+      },
+      "href": "/food/9003504",
+      "detailUrl": "/content/v2/details/food/9003504.json.gz"
+    },
+    {
+      "id": "9003505",
+      "title": "臻品秋日田园派",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色冰属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色冰属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/0ed3ca0ed581fa157c4f5cf9e382fcb0a7dfea417fe4447987d730e97e37c51f.webp",
+        "alt": "tex_icon_item_dishes228.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12644
+      },
+      "href": "/food/9003505",
+      "detailUrl": "/content/v2/details/food/9003505.json.gz"
+    },
+    {
+      "id": "9003601",
+      "title": "普通圆滚滚南瓜包",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击伤害提升12%，持续300秒",
+      "body": "食用后全体角色暴击伤害提升12%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3a96c1a386f9f451aa5eee12b6cf9e0b095db95d8720792eaca88f708aada032.webp",
+        "alt": "tex_icon_item_dishes229.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13160
+      },
+      "href": "/food/9003601",
+      "detailUrl": "/content/v2/details/food/9003601.json.gz"
+    },
+    {
+      "id": "9003602",
+      "title": "优质圆滚滚南瓜包",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击伤害提升12%，持续325秒",
+      "body": "食用后全体角色暴击伤害提升12%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3a96c1a386f9f451aa5eee12b6cf9e0b095db95d8720792eaca88f708aada032.webp",
+        "alt": "tex_icon_item_dishes229.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13160
+      },
+      "href": "/food/9003602",
+      "detailUrl": "/content/v2/details/food/9003602.json.gz"
+    },
+    {
+      "id": "9003603",
+      "title": "卓越圆滚滚南瓜包",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击伤害提升12%，持续350秒",
+      "body": "食用后全体角色暴击伤害提升12%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3a96c1a386f9f451aa5eee12b6cf9e0b095db95d8720792eaca88f708aada032.webp",
+        "alt": "tex_icon_item_dishes229.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13160
+      },
+      "href": "/food/9003603",
+      "detailUrl": "/content/v2/details/food/9003603.json.gz"
+    },
+    {
+      "id": "9003604",
+      "title": "完美圆滚滚南瓜包",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击伤害提升12%，持续375秒",
+      "body": "食用后全体角色暴击伤害提升12%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3a96c1a386f9f451aa5eee12b6cf9e0b095db95d8720792eaca88f708aada032.webp",
+        "alt": "tex_icon_item_dishes229.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13160
+      },
+      "href": "/food/9003604",
+      "detailUrl": "/content/v2/details/food/9003604.json.gz"
+    },
+    {
+      "id": "9003605",
+      "title": "臻品圆滚滚南瓜包",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色暴击伤害提升12%，持续400秒",
+      "body": "食用后全体角色暴击伤害提升12%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/3a96c1a386f9f451aa5eee12b6cf9e0b095db95d8720792eaca88f708aada032.webp",
+        "alt": "tex_icon_item_dishes229.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13160
+      },
+      "href": "/food/9003605",
+      "detailUrl": "/content/v2/details/food/9003605.json.gz"
+    },
+    {
+      "id": "9003901",
+      "title": "普通双色派派糖",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续300秒",
+      "body": "食用后全体角色防御力增加30，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "sha256": "e93e388d3162a7744438c77ab76b5d7aaf069a9fc1522bf3a2dca48685da416b",
+        "url": "/media/catalog-thumbs/e26875c76ad66ead05b8325b61e8976e43b135a60cad380b89c373c216f4f773.webp",
+        "alt": "tex_icon_item_dishes232.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 12994,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9003901",
+      "detailUrl": "/content/v2/details/food/9003901.json.gz"
+    },
+    {
+      "id": "9003902",
+      "title": "优质双色派派糖",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续325秒",
+      "body": "食用后全体角色防御力增加30，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "sha256": "e93e388d3162a7744438c77ab76b5d7aaf069a9fc1522bf3a2dca48685da416b",
+        "url": "/media/catalog-thumbs/e26875c76ad66ead05b8325b61e8976e43b135a60cad380b89c373c216f4f773.webp",
+        "alt": "tex_icon_item_dishes232.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 12994,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9003902",
+      "detailUrl": "/content/v2/details/food/9003902.json.gz"
+    },
+    {
+      "id": "9003903",
+      "title": "卓越双色派派糖",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续350秒",
+      "body": "食用后全体角色防御力增加30，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "sha256": "e93e388d3162a7744438c77ab76b5d7aaf069a9fc1522bf3a2dca48685da416b",
+        "url": "/media/catalog-thumbs/e26875c76ad66ead05b8325b61e8976e43b135a60cad380b89c373c216f4f773.webp",
+        "alt": "tex_icon_item_dishes232.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 12994,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9003903",
+      "detailUrl": "/content/v2/details/food/9003903.json.gz"
+    },
+    {
+      "id": "9003904",
+      "title": "完美双色派派糖",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续375秒",
+      "body": "食用后全体角色防御力增加30，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "sha256": "e93e388d3162a7744438c77ab76b5d7aaf069a9fc1522bf3a2dca48685da416b",
+        "url": "/media/catalog-thumbs/e26875c76ad66ead05b8325b61e8976e43b135a60cad380b89c373c216f4f773.webp",
+        "alt": "tex_icon_item_dishes232.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 12994,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9003904",
+      "detailUrl": "/content/v2/details/food/9003904.json.gz"
+    },
+    {
+      "id": "9003905",
+      "title": "臻品双色派派糖",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加30，持续400秒",
+      "body": "食用后全体角色防御力增加30，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "sha256": "e93e388d3162a7744438c77ab76b5d7aaf069a9fc1522bf3a2dca48685da416b",
+        "url": "/media/catalog-thumbs/e26875c76ad66ead05b8325b61e8976e43b135a60cad380b89c373c216f4f773.webp",
+        "alt": "tex_icon_item_dishes232.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 12994,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9003905",
+      "detailUrl": "/content/v2/details/food/9003905.json.gz"
+    },
+    {
+      "id": "9004001",
+      "title": "璐璐卡爱心药膳(改)",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升4%，持续300秒",
+      "body": "食用后全体角色治疗效果提升4%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ec89d40f067f51b1bd89996ad4a0d94d38de032e76fef3d284d01cf6a068a759.webp",
+        "alt": "tex_icon_item_dishes235.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13756
+      },
+      "href": "/food/9004001",
+      "detailUrl": "/content/v2/details/food/9004001.json.gz"
+    },
+    {
+      "id": "9004101",
+      "title": "普通璐璐卡营养餐",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续300秒",
+      "body": "食用后全体角色治疗效果提升6%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/7b4c169c88a5a4df69bb21d89a675f7573b11c5dd3b21d09547592f786b2e597.webp",
+        "alt": "tex_icon_item_dishes233.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9258
+      },
+      "href": "/food/9004101",
+      "detailUrl": "/content/v2/details/food/9004101.json.gz"
+    },
+    {
+      "id": "9004102",
+      "title": "优质璐璐卡营养餐",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续325秒",
+      "body": "食用后全体角色治疗效果提升6%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/7b4c169c88a5a4df69bb21d89a675f7573b11c5dd3b21d09547592f786b2e597.webp",
+        "alt": "tex_icon_item_dishes233.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9258
+      },
+      "href": "/food/9004102",
+      "detailUrl": "/content/v2/details/food/9004102.json.gz"
+    },
+    {
+      "id": "9004103",
+      "title": "卓越璐璐卡营养餐",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续350秒",
+      "body": "食用后全体角色治疗效果提升6%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/7b4c169c88a5a4df69bb21d89a675f7573b11c5dd3b21d09547592f786b2e597.webp",
+        "alt": "tex_icon_item_dishes233.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9258
+      },
+      "href": "/food/9004103",
+      "detailUrl": "/content/v2/details/food/9004103.json.gz"
+    },
+    {
+      "id": "9004104",
+      "title": "完美璐璐卡营养餐",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续375秒",
+      "body": "食用后全体角色治疗效果提升6%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/7b4c169c88a5a4df69bb21d89a675f7573b11c5dd3b21d09547592f786b2e597.webp",
+        "alt": "tex_icon_item_dishes233.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9258
+      },
+      "href": "/food/9004104",
+      "detailUrl": "/content/v2/details/food/9004104.json.gz"
+    },
+    {
+      "id": "9004105",
+      "title": "臻品璐璐卡营养餐",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续400秒",
+      "body": "食用后全体角色治疗效果提升6%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/7b4c169c88a5a4df69bb21d89a675f7573b11c5dd3b21d09547592f786b2e597.webp",
+        "alt": "tex_icon_item_dishes233.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 9258
+      },
+      "href": "/food/9004105",
+      "detailUrl": "/content/v2/details/food/9004105.json.gz"
+    },
+    {
+      "id": "9004201",
+      "title": "普通星临者素肉丸",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续300秒",
+      "body": "食用后全体角色防御力增加20，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/53d6ab093951828c7f36b5ff5b3f634e77deeead47d396d7f97b9c70a188b916.webp",
+        "alt": "tex_icon_item_dishes234.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10246
+      },
+      "href": "/food/9004201",
+      "detailUrl": "/content/v2/details/food/9004201.json.gz"
+    },
+    {
+      "id": "9004202",
+      "title": "优质星临者素肉丸",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续325秒",
+      "body": "食用后全体角色防御力增加20，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/53d6ab093951828c7f36b5ff5b3f634e77deeead47d396d7f97b9c70a188b916.webp",
+        "alt": "tex_icon_item_dishes234.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10246
+      },
+      "href": "/food/9004202",
+      "detailUrl": "/content/v2/details/food/9004202.json.gz"
+    },
+    {
+      "id": "9004203",
+      "title": "卓越星临者素肉丸",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续350秒",
+      "body": "食用后全体角色防御力增加20，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/53d6ab093951828c7f36b5ff5b3f634e77deeead47d396d7f97b9c70a188b916.webp",
+        "alt": "tex_icon_item_dishes234.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10246
+      },
+      "href": "/food/9004203",
+      "detailUrl": "/content/v2/details/food/9004203.json.gz"
+    },
+    {
+      "id": "9004204",
+      "title": "完美星临者素肉丸",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续375秒",
+      "body": "食用后全体角色防御力增加20，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/53d6ab093951828c7f36b5ff5b3f634e77deeead47d396d7f97b9c70a188b916.webp",
+        "alt": "tex_icon_item_dishes234.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10246
+      },
+      "href": "/food/9004204",
+      "detailUrl": "/content/v2/details/food/9004204.json.gz"
+    },
+    {
+      "id": "9004205",
+      "title": "臻品星临者素肉丸",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加20，持续400秒",
+      "body": "食用后全体角色防御力增加20，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/53d6ab093951828c7f36b5ff5b3f634e77deeead47d396d7f97b9c70a188b916.webp",
+        "alt": "tex_icon_item_dishes234.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10246
+      },
+      "href": "/food/9004205",
+      "detailUrl": "/content/v2/details/food/9004205.json.gz"
+    },
+    {
+      "id": "9004301",
+      "title": "普通红茄蜜",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加90，持续300秒",
+      "body": "食用后全体角色攻击力增加90，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/886b0e7945ef0f9b62163ccda0e7864cd29f7a0b47f558a84467a090074326e5.webp",
+        "alt": "tex_icon_item_dishes303.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11190
+      },
+      "href": "/food/9004301",
+      "detailUrl": "/content/v2/details/food/9004301.json.gz"
+    },
+    {
+      "id": "9004302",
+      "title": "优质红茄蜜",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加90，持续325秒",
+      "body": "食用后全体角色攻击力增加90，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/886b0e7945ef0f9b62163ccda0e7864cd29f7a0b47f558a84467a090074326e5.webp",
+        "alt": "tex_icon_item_dishes303.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11190
+      },
+      "href": "/food/9004302",
+      "detailUrl": "/content/v2/details/food/9004302.json.gz"
+    },
+    {
+      "id": "9004303",
+      "title": "卓越红茄蜜",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加90，持续350秒",
+      "body": "食用后全体角色攻击力增加90，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/886b0e7945ef0f9b62163ccda0e7864cd29f7a0b47f558a84467a090074326e5.webp",
+        "alt": "tex_icon_item_dishes303.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11190
+      },
+      "href": "/food/9004303",
+      "detailUrl": "/content/v2/details/food/9004303.json.gz"
+    },
+    {
+      "id": "9004304",
+      "title": "完美红茄蜜",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加90，持续375秒",
+      "body": "食用后全体角色攻击力增加90，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/886b0e7945ef0f9b62163ccda0e7864cd29f7a0b47f558a84467a090074326e5.webp",
+        "alt": "tex_icon_item_dishes303.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11190
+      },
+      "href": "/food/9004304",
+      "detailUrl": "/content/v2/details/food/9004304.json.gz"
+    },
+    {
+      "id": "9004305",
+      "title": "臻品红茄蜜",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后全体角色攻击力增加90，持续400秒",
+      "body": "食用后全体角色攻击力增加90，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/886b0e7945ef0f9b62163ccda0e7864cd29f7a0b47f558a84467a090074326e5.webp",
+        "alt": "tex_icon_item_dishes303.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 11190
+      },
+      "href": "/food/9004305",
+      "detailUrl": "/content/v2/details/food/9004305.json.gz"
+    },
+    {
+      "id": "9004501",
+      "title": "金红蜜语",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升4%，持续300秒",
+      "body": "食用后全体角色治疗效果提升4%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/c1d3f41ce15dbdbf0e65547a6a17718609c50444559a7debf458e974dec018ae.webp",
+        "alt": "tex_icon_item_dishes305.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10316
+      },
+      "href": "/food/9004501",
+      "detailUrl": "/content/v2/details/food/9004501.json.gz"
+    },
+    {
+      "id": "9004601",
+      "title": "普通汁汁炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色火属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色火属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a4660517edf2d8da9654d4af73020921f788408485c4516b5d0146410298fd30.webp",
+        "alt": "tex_icon_item_dishes306.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12632
+      },
+      "href": "/food/9004601",
+      "detailUrl": "/content/v2/details/food/9004601.json.gz"
+    },
+    {
+      "id": "9004602",
+      "title": "优质汁汁炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色火属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色火属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a4660517edf2d8da9654d4af73020921f788408485c4516b5d0146410298fd30.webp",
+        "alt": "tex_icon_item_dishes306.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12632
+      },
+      "href": "/food/9004602",
+      "detailUrl": "/content/v2/details/food/9004602.json.gz"
+    },
+    {
+      "id": "9004603",
+      "title": "卓越汁汁炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色火属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色火属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a4660517edf2d8da9654d4af73020921f788408485c4516b5d0146410298fd30.webp",
+        "alt": "tex_icon_item_dishes306.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12632
+      },
+      "href": "/food/9004603",
+      "detailUrl": "/content/v2/details/food/9004603.json.gz"
+    },
+    {
+      "id": "9004604",
+      "title": "完美汁汁炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色火属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色火属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a4660517edf2d8da9654d4af73020921f788408485c4516b5d0146410298fd30.webp",
+        "alt": "tex_icon_item_dishes306.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12632
+      },
+      "href": "/food/9004604",
+      "detailUrl": "/content/v2/details/food/9004604.json.gz"
+    },
+    {
+      "id": "9004605",
+      "title": "臻品汁汁炖肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色火属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色火属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a4660517edf2d8da9654d4af73020921f788408485c4516b5d0146410298fd30.webp",
+        "alt": "tex_icon_item_dishes306.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12632
+      },
+      "href": "/food/9004605",
+      "detailUrl": "/content/v2/details/food/9004605.json.gz"
+    },
+    {
+      "id": "9004801",
+      "title": "飞燕舒芙蕾",
+      "subtitle": "生存 · 2星",
+      "summary": "食用后全体角色防御力增加25，持续300秒",
+      "body": "食用后全体角色防御力增加25，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "料理",
+        "生存",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/a2a887525461d1e19ea98f2a88f247a25588ed7658bf974eb227dc9d02b250f2.webp",
+        "alt": "tex_icon_item_dishes308.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13462
+      },
+      "href": "/food/9004801",
+      "detailUrl": "/content/v2/details/food/9004801.json.gz"
+    },
+    {
+      "id": "9004901",
+      "title": "普通派派酥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色光属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色光属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/5277fc1187b4e1fdcff4cfb7ec4f1358b406fbfe28c791f40b624c2d2a4e8210.webp",
+        "alt": "tex_icon_item_dishes309.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13972
+      },
+      "href": "/food/9004901",
+      "detailUrl": "/content/v2/details/food/9004901.json.gz"
+    },
+    {
+      "id": "9004902",
+      "title": "优质派派酥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色光属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色光属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/5277fc1187b4e1fdcff4cfb7ec4f1358b406fbfe28c791f40b624c2d2a4e8210.webp",
+        "alt": "tex_icon_item_dishes309.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13972
+      },
+      "href": "/food/9004902",
+      "detailUrl": "/content/v2/details/food/9004902.json.gz"
+    },
+    {
+      "id": "9004903",
+      "title": "卓越派派酥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色光属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色光属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/5277fc1187b4e1fdcff4cfb7ec4f1358b406fbfe28c791f40b624c2d2a4e8210.webp",
+        "alt": "tex_icon_item_dishes309.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13972
+      },
+      "href": "/food/9004903",
+      "detailUrl": "/content/v2/details/food/9004903.json.gz"
+    },
+    {
+      "id": "9004904",
+      "title": "完美派派酥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色光属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色光属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/5277fc1187b4e1fdcff4cfb7ec4f1358b406fbfe28c791f40b624c2d2a4e8210.webp",
+        "alt": "tex_icon_item_dishes309.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13972
+      },
+      "href": "/food/9004904",
+      "detailUrl": "/content/v2/details/food/9004904.json.gz"
+    },
+    {
+      "id": "9004905",
+      "title": "臻品派派酥",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色光属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色光属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/5277fc1187b4e1fdcff4cfb7ec4f1358b406fbfe28c791f40b624c2d2a4e8210.webp",
+        "alt": "tex_icon_item_dishes309.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13972
+      },
+      "href": "/food/9004905",
+      "detailUrl": "/content/v2/details/food/9004905.json.gz"
+    },
+    {
+      "id": "9005101",
+      "title": "普通珍珠薯泥",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加350，防御力增加100，持续300秒",
+      "body": "食用后全体角色攻击力增加350，防御力增加100，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/27d704e5aa4eedd1c1ec8a094990ad91eef667e3eeb5725ce9974d40b5ab884b.webp",
+        "alt": "tex_icon_item_dishes311.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13896
+      },
+      "href": "/food/9005101",
+      "detailUrl": "/content/v2/details/food/9005101.json.gz"
+    },
+    {
+      "id": "9005102",
+      "title": "优质珍珠薯泥",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加350，防御力增加100，持续325秒",
+      "body": "食用后全体角色攻击力增加350，防御力增加100，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/27d704e5aa4eedd1c1ec8a094990ad91eef667e3eeb5725ce9974d40b5ab884b.webp",
+        "alt": "tex_icon_item_dishes311.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13896
+      },
+      "href": "/food/9005102",
+      "detailUrl": "/content/v2/details/food/9005102.json.gz"
+    },
+    {
+      "id": "9005103",
+      "title": "卓越珍珠薯泥",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加350，防御力增加100，持续350秒",
+      "body": "食用后全体角色攻击力增加350，防御力增加100，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/27d704e5aa4eedd1c1ec8a094990ad91eef667e3eeb5725ce9974d40b5ab884b.webp",
+        "alt": "tex_icon_item_dishes311.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13896
+      },
+      "href": "/food/9005103",
+      "detailUrl": "/content/v2/details/food/9005103.json.gz"
+    },
+    {
+      "id": "9005104",
+      "title": "完美珍珠薯泥",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加350，防御力增加100，持续375秒",
+      "body": "食用后全体角色攻击力增加350，防御力增加100，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/27d704e5aa4eedd1c1ec8a094990ad91eef667e3eeb5725ce9974d40b5ab884b.webp",
+        "alt": "tex_icon_item_dishes311.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13896
+      },
+      "href": "/food/9005104",
+      "detailUrl": "/content/v2/details/food/9005104.json.gz"
+    },
+    {
+      "id": "9005105",
+      "title": "臻品珍珠薯泥",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色攻击力增加350，防御力增加100，持续400秒",
+      "body": "食用后全体角色攻击力增加350，防御力增加100，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/27d704e5aa4eedd1c1ec8a094990ad91eef667e3eeb5725ce9974d40b5ab884b.webp",
+        "alt": "tex_icon_item_dishes311.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13896
+      },
+      "href": "/food/9005105",
+      "detailUrl": "/content/v2/details/food/9005105.json.gz"
+    },
+    {
+      "id": "9005301",
+      "title": "普通跑得快",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色雷属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色雷属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/84de9bfe4c1c4792744fbeb0956996db07c6bddbf5bb68a53265da76d335b12d.webp",
+        "alt": "tex_icon_item_dishes313.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 14908
+      },
+      "href": "/food/9005301",
+      "detailUrl": "/content/v2/details/food/9005301.json.gz"
+    },
+    {
+      "id": "9005302",
+      "title": "优质跑得快",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色雷属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色雷属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/84de9bfe4c1c4792744fbeb0956996db07c6bddbf5bb68a53265da76d335b12d.webp",
+        "alt": "tex_icon_item_dishes313.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 14908
+      },
+      "href": "/food/9005302",
+      "detailUrl": "/content/v2/details/food/9005302.json.gz"
+    },
+    {
+      "id": "9005303",
+      "title": "卓越跑得快",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色雷属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色雷属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/84de9bfe4c1c4792744fbeb0956996db07c6bddbf5bb68a53265da76d335b12d.webp",
+        "alt": "tex_icon_item_dishes313.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 14908
+      },
+      "href": "/food/9005303",
+      "detailUrl": "/content/v2/details/food/9005303.json.gz"
+    },
+    {
+      "id": "9005304",
+      "title": "完美跑得快",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色雷属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色雷属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/84de9bfe4c1c4792744fbeb0956996db07c6bddbf5bb68a53265da76d335b12d.webp",
+        "alt": "tex_icon_item_dishes313.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 14908
+      },
+      "href": "/food/9005304",
+      "detailUrl": "/content/v2/details/food/9005304.json.gz"
+    },
+    {
+      "id": "9005305",
+      "title": "臻品跑得快",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色雷属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色雷属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/84de9bfe4c1c4792744fbeb0956996db07c6bddbf5bb68a53265da76d335b12d.webp",
+        "alt": "tex_icon_item_dishes313.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 14908
+      },
+      "href": "/food/9005305",
+      "detailUrl": "/content/v2/details/food/9005305.json.gz"
+    },
+    {
+      "id": "9005501",
+      "title": "普通蜜汁新月薯",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续300秒",
+      "body": "食用后全体角色治疗效果提升6%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebf98134204c63ac9225ebcf375cb54cb8f300a351472eb167ce212dc1d8a16f.webp",
+        "alt": "tex_icon_item_dishes315.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13170
+      },
+      "href": "/food/9005501",
+      "detailUrl": "/content/v2/details/food/9005501.json.gz"
+    },
+    {
+      "id": "9005502",
+      "title": "优质蜜汁新月薯",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续325秒",
+      "body": "食用后全体角色治疗效果提升6%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebf98134204c63ac9225ebcf375cb54cb8f300a351472eb167ce212dc1d8a16f.webp",
+        "alt": "tex_icon_item_dishes315.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13170
+      },
+      "href": "/food/9005502",
+      "detailUrl": "/content/v2/details/food/9005502.json.gz"
+    },
+    {
+      "id": "9005503",
+      "title": "卓越蜜汁新月薯",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续350秒",
+      "body": "食用后全体角色治疗效果提升6%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebf98134204c63ac9225ebcf375cb54cb8f300a351472eb167ce212dc1d8a16f.webp",
+        "alt": "tex_icon_item_dishes315.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13170
+      },
+      "href": "/food/9005503",
+      "detailUrl": "/content/v2/details/food/9005503.json.gz"
+    },
+    {
+      "id": "9005504",
+      "title": "完美蜜汁新月薯",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续375秒",
+      "body": "食用后全体角色治疗效果提升6%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebf98134204c63ac9225ebcf375cb54cb8f300a351472eb167ce212dc1d8a16f.webp",
+        "alt": "tex_icon_item_dishes315.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13170
+      },
+      "href": "/food/9005504",
+      "detailUrl": "/content/v2/details/food/9005504.json.gz"
+    },
+    {
+      "id": "9005505",
+      "title": "臻品蜜汁新月薯",
+      "subtitle": "饱腹 · 2星",
+      "summary": "食用后全体角色治疗效果提升6%，持续400秒",
+      "body": "食用后全体角色治疗效果提升6%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebf98134204c63ac9225ebcf375cb54cb8f300a351472eb167ce212dc1d8a16f.webp",
+        "alt": "tex_icon_item_dishes315.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13170
+      },
+      "href": "/food/9005505",
+      "detailUrl": "/content/v2/details/food/9005505.json.gz"
+    },
+    {
+      "id": "9005601",
+      "title": "三花露",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续300秒",
+      "body": "食用后全体角色治疗效果提升15%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "料理",
+        "饱腹",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e78707da61bf8892d4173706cd9cd8ba5ff088b690e1937fb8080b96b5fc260f.webp",
+        "alt": "tex_icon_item_dishes316.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12370
+      },
+      "href": "/food/9005601",
+      "detailUrl": "/content/v2/details/food/9005601.json.gz"
+    },
+    {
+      "id": "9005701",
+      "title": "普通隔夜金麦",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色水属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色水属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/6c4e91cf3f040651cf2352f13320a33a22fd259cb0bbbb3e0c71e5d6814a9af5.webp",
+        "alt": "tex_icon_item_dishes317.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12404
+      },
+      "href": "/food/9005701",
+      "detailUrl": "/content/v2/details/food/9005701.json.gz"
+    },
+    {
+      "id": "9005702",
+      "title": "优质隔夜金麦",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色水属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色水属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/6c4e91cf3f040651cf2352f13320a33a22fd259cb0bbbb3e0c71e5d6814a9af5.webp",
+        "alt": "tex_icon_item_dishes317.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12404
+      },
+      "href": "/food/9005702",
+      "detailUrl": "/content/v2/details/food/9005702.json.gz"
+    },
+    {
+      "id": "9005703",
+      "title": "卓越隔夜金麦",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色水属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色水属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/6c4e91cf3f040651cf2352f13320a33a22fd259cb0bbbb3e0c71e5d6814a9af5.webp",
+        "alt": "tex_icon_item_dishes317.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12404
+      },
+      "href": "/food/9005703",
+      "detailUrl": "/content/v2/details/food/9005703.json.gz"
+    },
+    {
+      "id": "9005704",
+      "title": "完美隔夜金麦",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色水属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色水属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/6c4e91cf3f040651cf2352f13320a33a22fd259cb0bbbb3e0c71e5d6814a9af5.webp",
+        "alt": "tex_icon_item_dishes317.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12404
+      },
+      "href": "/food/9005704",
+      "detailUrl": "/content/v2/details/food/9005704.json.gz"
+    },
+    {
+      "id": "9005705",
+      "title": "臻品隔夜金麦",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色水属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色水属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/6c4e91cf3f040651cf2352f13320a33a22fd259cb0bbbb3e0c71e5d6814a9af5.webp",
+        "alt": "tex_icon_item_dishes317.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12404
+      },
+      "href": "/food/9005705",
+      "detailUrl": "/content/v2/details/food/9005705.json.gz"
+    },
+    {
+      "id": "9005801",
+      "title": "普通火辣辣辣红果",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色地属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色地属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e087faafef4500ee8946632001b23b67e0aebee96f253bddea662b113fa93544.webp",
+        "alt": "tex_icon_item_dishes318.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12004
+      },
+      "href": "/food/9005801",
+      "detailUrl": "/content/v2/details/food/9005801.json.gz"
+    },
+    {
+      "id": "9005802",
+      "title": "优质火辣辣辣红果",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色地属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色地属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e087faafef4500ee8946632001b23b67e0aebee96f253bddea662b113fa93544.webp",
+        "alt": "tex_icon_item_dishes318.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12004
+      },
+      "href": "/food/9005802",
+      "detailUrl": "/content/v2/details/food/9005802.json.gz"
+    },
+    {
+      "id": "9005803",
+      "title": "卓越火辣辣辣红果",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色地属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色地属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e087faafef4500ee8946632001b23b67e0aebee96f253bddea662b113fa93544.webp",
+        "alt": "tex_icon_item_dishes318.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12004
+      },
+      "href": "/food/9005803",
+      "detailUrl": "/content/v2/details/food/9005803.json.gz"
+    },
+    {
+      "id": "9005804",
+      "title": "完美火辣辣辣红果",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色地属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色地属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e087faafef4500ee8946632001b23b67e0aebee96f253bddea662b113fa93544.webp",
+        "alt": "tex_icon_item_dishes318.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12004
+      },
+      "href": "/food/9005804",
+      "detailUrl": "/content/v2/details/food/9005804.json.gz"
+    },
+    {
+      "id": "9005805",
+      "title": "臻品火辣辣辣红果",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色地属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色地属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/e087faafef4500ee8946632001b23b67e0aebee96f253bddea662b113fa93544.webp",
+        "alt": "tex_icon_item_dishes318.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 12004
+      },
+      "href": "/food/9005805",
+      "detailUrl": "/content/v2/details/food/9005805.json.gz"
+    },
+    {
+      "id": "9006001",
+      "title": "普通谷仓满溢",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色破韧值增加60，持续300秒",
+      "body": "食用后全体角色破韧值增加60，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebfbebada5a5f311c5a3e0dc18118d9a8d11e3d1af5723034e063013eb227ec9.webp",
+        "alt": "tex_icon_item_dishes320.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13326
+      },
+      "href": "/food/9006001",
+      "detailUrl": "/content/v2/details/food/9006001.json.gz"
+    },
+    {
+      "id": "9006002",
+      "title": "优质谷仓满溢",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色破韧值增加60，持续325秒",
+      "body": "食用后全体角色破韧值增加60，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebfbebada5a5f311c5a3e0dc18118d9a8d11e3d1af5723034e063013eb227ec9.webp",
+        "alt": "tex_icon_item_dishes320.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13326
+      },
+      "href": "/food/9006002",
+      "detailUrl": "/content/v2/details/food/9006002.json.gz"
+    },
+    {
+      "id": "9006003",
+      "title": "卓越谷仓满溢",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色破韧值增加60，持续350秒",
+      "body": "食用后全体角色破韧值增加60，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebfbebada5a5f311c5a3e0dc18118d9a8d11e3d1af5723034e063013eb227ec9.webp",
+        "alt": "tex_icon_item_dishes320.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13326
+      },
+      "href": "/food/9006003",
+      "detailUrl": "/content/v2/details/food/9006003.json.gz"
+    },
+    {
+      "id": "9006004",
+      "title": "完美谷仓满溢",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色破韧值增加60，持续375秒",
+      "body": "食用后全体角色破韧值增加60，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebfbebada5a5f311c5a3e0dc18118d9a8d11e3d1af5723034e063013eb227ec9.webp",
+        "alt": "tex_icon_item_dishes320.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13326
+      },
+      "href": "/food/9006004",
+      "detailUrl": "/content/v2/details/food/9006004.json.gz"
+    },
+    {
+      "id": "9006005",
+      "title": "臻品谷仓满溢",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色破韧值增加60，持续400秒",
+      "body": "食用后全体角色破韧值增加60，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/ebfbebada5a5f311c5a3e0dc18118d9a8d11e3d1af5723034e063013eb227ec9.webp",
+        "alt": "tex_icon_item_dishes320.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13326
+      },
+      "href": "/food/9006005",
+      "detailUrl": "/content/v2/details/food/9006005.json.gz"
+    },
+    {
+      "id": "9006201",
+      "title": "滋滋盐焗肉",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后全体角色攻击力增加110，持续300秒",
+      "body": "食用后全体角色攻击力增加110，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/dc0731388e2de3415cb71c13281e5742c9630124dfec4d5efa6300fbee12a97d.webp",
+        "alt": "tex_icon_item_dishes322.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10656
+      },
+      "href": "/food/9006201",
+      "detailUrl": "/content/v2/details/food/9006201.json.gz"
+    },
+    {
+      "id": "9006301",
+      "title": "普通友爱团子",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后不会使野生奇波生命值低于1%，持续30秒",
+      "body": "食用后不会使野生奇波生命值低于1%，持续30秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9747c59db25e529b9da78ff3852684a060f22295bac5fc305aaff6ee6b102996.webp",
+        "alt": "tex_icon_item_dishes301.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13188
+      },
+      "href": "/food/9006301",
+      "detailUrl": "/content/v2/details/food/9006301.json.gz"
+    },
+    {
+      "id": "9006302",
+      "title": "优质友爱团子",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后不会使野生奇波生命值低于1%，持续35秒",
+      "body": "食用后不会使野生奇波生命值低于1%，持续35秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9747c59db25e529b9da78ff3852684a060f22295bac5fc305aaff6ee6b102996.webp",
+        "alt": "tex_icon_item_dishes301.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13188
+      },
+      "href": "/food/9006302",
+      "detailUrl": "/content/v2/details/food/9006302.json.gz"
+    },
+    {
+      "id": "9006303",
+      "title": "卓越友爱团子",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后不会使野生奇波生命值低于1%，持续40秒",
+      "body": "食用后不会使野生奇波生命值低于1%，持续40秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9747c59db25e529b9da78ff3852684a060f22295bac5fc305aaff6ee6b102996.webp",
+        "alt": "tex_icon_item_dishes301.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13188
+      },
+      "href": "/food/9006303",
+      "detailUrl": "/content/v2/details/food/9006303.json.gz"
+    },
+    {
+      "id": "9006304",
+      "title": "完美友爱团子",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后不会使野生奇波生命值低于1%，持续45秒",
+      "body": "食用后不会使野生奇波生命值低于1%，持续45秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9747c59db25e529b9da78ff3852684a060f22295bac5fc305aaff6ee6b102996.webp",
+        "alt": "tex_icon_item_dishes301.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13188
+      },
+      "href": "/food/9006304",
+      "detailUrl": "/content/v2/details/food/9006304.json.gz"
+    },
+    {
+      "id": "9006305",
+      "title": "臻品友爱团子",
+      "subtitle": "战斗 · 2星",
+      "summary": "食用后不会使野生奇波生命值低于1%，持续50秒",
+      "body": "食用后不会使野生奇波生命值低于1%，持续50秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "2星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/9747c59db25e529b9da78ff3852684a060f22295bac5fc305aaff6ee6b102996.webp",
+        "alt": "tex_icon_item_dishes301.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 13188
+      },
+      "href": "/food/9006305",
+      "detailUrl": "/content/v2/details/food/9006305.json.gz"
+    },
+    {
+      "id": "9006401",
+      "title": "普通幸运甜糕",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后使星结成功率小幅提升，持续60秒",
+      "body": "食用后使星结成功率小幅提升，持续60秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/067513ac89d3531a55b0ca81f7bcc7302d876104d7893e7a57465f7ca9014723.webp",
+        "alt": "tex_icon_item_dishes302.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10762
+      },
+      "href": "/food/9006401",
+      "detailUrl": "/content/v2/details/food/9006401.json.gz"
+    },
+    {
+      "id": "9006402",
+      "title": "优质幸运甜糕",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后使星结成功率小幅提升，持续65秒",
+      "body": "食用后使星结成功率小幅提升，持续65秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/067513ac89d3531a55b0ca81f7bcc7302d876104d7893e7a57465f7ca9014723.webp",
+        "alt": "tex_icon_item_dishes302.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10762
+      },
+      "href": "/food/9006402",
+      "detailUrl": "/content/v2/details/food/9006402.json.gz"
+    },
+    {
+      "id": "9006403",
+      "title": "卓越幸运甜糕",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后使星结成功率小幅提升，持续70秒",
+      "body": "食用后使星结成功率小幅提升，持续70秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/067513ac89d3531a55b0ca81f7bcc7302d876104d7893e7a57465f7ca9014723.webp",
+        "alt": "tex_icon_item_dishes302.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10762
+      },
+      "href": "/food/9006403",
+      "detailUrl": "/content/v2/details/food/9006403.json.gz"
+    },
+    {
+      "id": "9006404",
+      "title": "完美幸运甜糕",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后使星结成功率小幅提升，持续75秒",
+      "body": "食用后使星结成功率小幅提升，持续75秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/067513ac89d3531a55b0ca81f7bcc7302d876104d7893e7a57465f7ca9014723.webp",
+        "alt": "tex_icon_item_dishes302.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10762
+      },
+      "href": "/food/9006404",
+      "detailUrl": "/content/v2/details/food/9006404.json.gz"
+    },
+    {
+      "id": "9006405",
+      "title": "臻品幸运甜糕",
+      "subtitle": "战斗 · 3星",
+      "summary": "食用后使星结成功率小幅提升，持续80秒",
+      "body": "食用后使星结成功率小幅提升，持续80秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "料理",
+        "战斗",
+        "3星"
+      ],
+      "image": {
+        "url": "/media/catalog-thumbs/067513ac89d3531a55b0ca81f7bcc7302d876104d7893e7a57465f7ca9014723.webp",
+        "alt": "tex_icon_item_dishes302.png",
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420",
+        "width": 252,
+        "height": 252,
+        "bytes": 10762
+      },
+      "href": "/food/9006405",
+      "detailUrl": "/content/v2/details/food/9006405.json.gz"
+    },
+    {
+      "id": "9006701",
+      "title": "普通红茄烘蛋",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色水属性，光属性伤害增加10%，持续300秒",
+      "body": "食用后全体角色水属性，光属性伤害增加10%，持续300秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "sha256": "f998d4a807ceb314dfeb636d8cb340f4479805ab08f22635cd90e36f31902cea",
+        "url": "/media/catalog-thumbs/b0d8ab37f69811396a1d064e9d1def049336be60c212ba05e74bb9ce1776cfc9.webp",
+        "alt": "tex_icon_item_dishes215.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 10850,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9006701",
+      "detailUrl": "/content/v2/details/food/9006701.json.gz"
+    },
+    {
+      "id": "9006702",
+      "title": "优质红茄烘蛋",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色水属性，光属性伤害增加10%，持续325秒",
+      "body": "食用后全体角色水属性，光属性伤害增加10%，持续325秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "sha256": "f998d4a807ceb314dfeb636d8cb340f4479805ab08f22635cd90e36f31902cea",
+        "url": "/media/catalog-thumbs/b0d8ab37f69811396a1d064e9d1def049336be60c212ba05e74bb9ce1776cfc9.webp",
+        "alt": "tex_icon_item_dishes215.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 10850,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9006702",
+      "detailUrl": "/content/v2/details/food/9006702.json.gz"
+    },
+    {
+      "id": "9006703",
+      "title": "卓越红茄烘蛋",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色水属性，光属性伤害增加10%，持续350秒",
+      "body": "食用后全体角色水属性，光属性伤害增加10%，持续350秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "sha256": "f998d4a807ceb314dfeb636d8cb340f4479805ab08f22635cd90e36f31902cea",
+        "url": "/media/catalog-thumbs/b0d8ab37f69811396a1d064e9d1def049336be60c212ba05e74bb9ce1776cfc9.webp",
+        "alt": "tex_icon_item_dishes215.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 10850,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9006703",
+      "detailUrl": "/content/v2/details/food/9006703.json.gz"
+    },
+    {
+      "id": "9006704",
+      "title": "完美红茄烘蛋",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色水属性，光属性伤害增加10%，持续375秒",
+      "body": "食用后全体角色水属性，光属性伤害增加10%，持续375秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "sha256": "f998d4a807ceb314dfeb636d8cb340f4479805ab08f22635cd90e36f31902cea",
+        "url": "/media/catalog-thumbs/b0d8ab37f69811396a1d064e9d1def049336be60c212ba05e74bb9ce1776cfc9.webp",
+        "alt": "tex_icon_item_dishes215.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 10850,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9006704",
+      "detailUrl": "/content/v2/details/food/9006704.json.gz"
+    },
+    {
+      "id": "9006705",
+      "title": "臻品红茄烘蛋",
+      "subtitle": "战斗 · 4星",
+      "summary": "食用后全体角色水属性，光属性伤害增加10%，持续400秒",
+      "body": "食用后全体角色水属性，光属性伤害增加10%，持续400秒",
+      "category": "战斗",
+      "tags": [
+        "common_item",
+        "战斗",
+        "4星"
+      ],
+      "image": {
+        "sha256": "f998d4a807ceb314dfeb636d8cb340f4479805ab08f22635cd90e36f31902cea",
+        "url": "/media/catalog-thumbs/b0d8ab37f69811396a1d064e9d1def049336be60c212ba05e74bb9ce1776cfc9.webp",
+        "alt": "tex_icon_item_dishes215.png",
+        "width": 252,
+        "height": 252,
+        "bytes": 10850,
+        "contentType": "image/webp",
+        "source": "CN_PC_3217420"
+      },
+      "href": "/food/9006705",
+      "detailUrl": "/content/v2/details/food/9006705.json.gz"
+    },
+    {
+      "id": "9007401",
+      "title": "普通蜂蜜松饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加5%，持续300秒",
+      "body": "食用后全体角色防御力增加5%，持续300秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "生存",
+        "3星"
+      ],
+      "href": "/food/9007401",
+      "detailUrl": "/content/v2/details/food/9007401.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/748c3d9f731bbc3d53440b555aef3a7b29c8f4aa7ad34237b2200714a96173fd.webp",
+        "alt": "普通蜂蜜松饼",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9506
+      }
+    },
+    {
+      "id": "9007402",
+      "title": "优质蜂蜜松饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加5%，持续325秒",
+      "body": "食用后全体角色防御力增加5%，持续325秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "生存",
+        "3星"
+      ],
+      "href": "/food/9007402",
+      "detailUrl": "/content/v2/details/food/9007402.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/748c3d9f731bbc3d53440b555aef3a7b29c8f4aa7ad34237b2200714a96173fd.webp",
+        "alt": "优质蜂蜜松饼",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9506
+      }
+    },
+    {
+      "id": "9007403",
+      "title": "卓越蜂蜜松饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加5%，持续350秒",
+      "body": "食用后全体角色防御力增加5%，持续350秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "生存",
+        "3星"
+      ],
+      "href": "/food/9007403",
+      "detailUrl": "/content/v2/details/food/9007403.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/748c3d9f731bbc3d53440b555aef3a7b29c8f4aa7ad34237b2200714a96173fd.webp",
+        "alt": "卓越蜂蜜松饼",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9506
+      }
+    },
+    {
+      "id": "9007404",
+      "title": "完美蜂蜜松饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加5%，持续375秒",
+      "body": "食用后全体角色防御力增加5%，持续375秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "生存",
+        "3星"
+      ],
+      "href": "/food/9007404",
+      "detailUrl": "/content/v2/details/food/9007404.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/748c3d9f731bbc3d53440b555aef3a7b29c8f4aa7ad34237b2200714a96173fd.webp",
+        "alt": "完美蜂蜜松饼",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9506
+      }
+    },
+    {
+      "id": "9007405",
+      "title": "臻品蜂蜜松饼",
+      "subtitle": "生存 · 3星",
+      "summary": "食用后全体角色防御力增加5%，持续400秒",
+      "body": "食用后全体角色防御力增加5%，持续400秒",
+      "category": "生存",
+      "tags": [
+        "common_item",
+        "生存",
+        "3星"
+      ],
+      "href": "/food/9007405",
+      "detailUrl": "/content/v2/details/food/9007405.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/748c3d9f731bbc3d53440b555aef3a7b29c8f4aa7ad34237b2200714a96173fd.webp",
+        "alt": "臻品蜂蜜松饼",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9506
+      }
+    },
+    {
+      "id": "9007501",
+      "title": "普通金麦奶早餐",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续300秒",
+      "body": "食用后全体角色治疗效果提升15%，持续300秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "饱腹",
+        "3星"
+      ],
+      "href": "/food/9007501",
+      "detailUrl": "/content/v2/details/food/9007501.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/351d60fc69014adf3c37c999f724dd2aa3b48ae47cd1d6b2b1dfcdcb4c59ad95.webp",
+        "alt": "普通金麦奶早餐",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9998
+      }
+    },
+    {
+      "id": "9007502",
+      "title": "优质金麦奶早餐",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续325秒",
+      "body": "食用后全体角色治疗效果提升15%，持续325秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "饱腹",
+        "3星"
+      ],
+      "href": "/food/9007502",
+      "detailUrl": "/content/v2/details/food/9007502.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/351d60fc69014adf3c37c999f724dd2aa3b48ae47cd1d6b2b1dfcdcb4c59ad95.webp",
+        "alt": "优质金麦奶早餐",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9998
+      }
+    },
+    {
+      "id": "9007503",
+      "title": "卓越金麦奶早餐",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续350秒",
+      "body": "食用后全体角色治疗效果提升15%，持续350秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "饱腹",
+        "3星"
+      ],
+      "href": "/food/9007503",
+      "detailUrl": "/content/v2/details/food/9007503.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/351d60fc69014adf3c37c999f724dd2aa3b48ae47cd1d6b2b1dfcdcb4c59ad95.webp",
+        "alt": "卓越金麦奶早餐",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9998
+      }
+    },
+    {
+      "id": "9007504",
+      "title": "完美金麦奶早餐",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续375秒",
+      "body": "食用后全体角色治疗效果提升15%，持续375秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "饱腹",
+        "3星"
+      ],
+      "href": "/food/9007504",
+      "detailUrl": "/content/v2/details/food/9007504.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/351d60fc69014adf3c37c999f724dd2aa3b48ae47cd1d6b2b1dfcdcb4c59ad95.webp",
+        "alt": "完美金麦奶早餐",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9998
+      }
+    },
+    {
+      "id": "9007505",
+      "title": "臻品金麦奶早餐",
+      "subtitle": "饱腹 · 3星",
+      "summary": "食用后全体角色治疗效果提升15%，持续400秒",
+      "body": "食用后全体角色治疗效果提升15%，持续400秒",
+      "category": "饱腹",
+      "tags": [
+        "common_item",
+        "饱腹",
+        "3星"
+      ],
+      "href": "/food/9007505",
+      "detailUrl": "/content/v2/details/food/9007505.json.gz",
+      "image": {
+        "url": "/media/catalog-thumbs/351d60fc69014adf3c37c999f724dd2aa3b48ae47cd1d6b2b1dfcdcb4c59ad95.webp",
+        "alt": "臻品金麦奶早餐",
+        "width": 252,
+        "height": 252,
+        "contentType": "image/webp",
+        "source": "CN_PC_3403586",
+        "sourcePackageVersion": "3403586",
+        "bytes": 9998
+      }
+    }
+  ]
+}
