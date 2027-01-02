@@ -5,7 +5,7 @@
 
 <template>
   <el-container>
-    <el-header>
+    <el-header height="84px">
       <h1>StarBornToolBox</h1>
     </el-header>
     <el-container>

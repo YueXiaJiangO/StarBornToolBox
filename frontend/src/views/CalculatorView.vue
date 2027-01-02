@@ -2,5 +2,14 @@
 </script>
 
 <template>
-  <h1>Calculator</h1>
+  <el-container>
+    <el-header>
+      <h1>Calculator</h1>
+    </el-header>
+    <el-main>
+      <el-card>
+        
+      </el-card>
+    </el-main>
+  </el-container>
 </template>

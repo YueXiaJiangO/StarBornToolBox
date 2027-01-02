@@ -23,7 +23,7 @@
 </script>
 
 <template>
-  <el-space direction="vertical" fill style="width: 100%">
+  <div class="catalog">
     <el-button type="primary" @click="catalogStore.loadCatalog">
       刷新目录
     </el-button>
@@ -43,5 +43,14 @@
     <CatalogDetail
       :selected-item="selectedItem"
     />
-  </el-space>
+  </div>
 </template>
+
+<style scoped>
+  .catalog {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+  }
+</style>
