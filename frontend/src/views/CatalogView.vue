@@ -6,8 +6,8 @@
   import CatalogFilters from '../components/CatalogFilters.vue';
   import CatalogTable from '../components/CatalogTable.vue';
   import CatalogDetail from '../components/CatalogDetail.vue';
-  // 定义响应式变量
   const catalogStore = useCatalogStore()
+  // storeToRefs 解构出来的仍是 ref，保持响应性；模板里 v-model 改它们就是直接改 store
   const { 
     loading,
     keyWord,
@@ -16,7 +16,7 @@
     roleOption,
     filteredItems
   } = storeToRefs(catalogStore)
-  // 在组件挂载时调用加载目录数据的函数
+  // 进入页面时加载（每次从别的页切回图鉴都会重新请求一次）
   onMounted(() => {
     catalogStore.loadCatalog()
   })

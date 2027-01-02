@@ -1,5 +1,6 @@
 <script setup lang="ts">
   import type { CatalogItem } from '../types'
+  // 点击某一行时把整行数据交给父组件，父组件据此更新详情卡片
   const emit = defineEmits<{
     selectItem: [row: CatalogItem]
   }>()

@@ -10,11 +10,12 @@ export const useCatalogStore = defineStore('catalog', () => {
     const keyWord = ref('') // 搜索关键字
     const selectedRole = ref('') // 战斗定位筛选
     const selectedItem = ref<CatalogItem | null>(null) // 选择暂存
+    // 下拉框选项：从当前数据里取出现有战斗定位并去重
     const roleOption = computed(() => {
         const roles = new Set(items.value.map(item => item.role).filter(Boolean))
         return [...roles]
       })
-    // 定义计算属性，根据关键字过滤目录项
+    // 按关键字 + 战斗定位过滤；关键字把每条记录所有字段拼成一个字符串再匹配（搜哪列都行）
     const filteredItems = computed(() =>
         items.value.filter(item => {
           const text = [
@@ -31,12 +32,13 @@ export const useCatalogStore = defineStore('catalog', () => {
           ].join(' ').toLowerCase()
     
           const matchKeyword = text.includes(keyWord.value.toLocaleLowerCase())
+          // selectedRole 为空字符串表示“全部”，不参与过滤
           const matchRole = !selectedRole.value || item.role === selectedRole.value
     
           return matchKeyword && matchRole
         })
     )
-    // 定义异步函数加载目录数据
+    // 定义异步函数加载目录数据（/api/catalog 经 vite 代理转发到后端 8765 端口）
     async function loadCatalog() {
         loading.value = true
         error.value = ''
@@ -53,6 +55,7 @@ export const useCatalogStore = defineStore('catalog', () => {
     function selectItem(row: CatalogItem) {
         selectedItem.value = row
     }
+    // setup store 必须 return，组件里才能拿到这些数据和函数
         return {
         items,
         loading,

@@ -1,9 +1,26 @@
 :root {
-   /* 配色变量：以后想统一换色，改这几行就行 */
+  /* 配色变量：以后想统一换色，改这几行就行 */
+  --bg: #f3f4f6;
+  --text: #9ca3af;
+  --text-h: #262936;
+  --border: #2e303a;
+  color-scheme: light;
+
+  font-family: system-ui, 'Segoe UI', 'Microsoft YaHei', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* 深色主题：settings store 给 <html> 加上 class="dark" 时生效 */
+html.dark {
+  /* 配色变量：以后想统一换色，改这几行就行 */
   --bg: #262936;
   --text: #9ca3af;
   --text-h: #f3f4f6;
   --border: #2e303a;
+  color-scheme: dark;
 
   font-family: system-ui, 'Segoe UI', 'Microsoft YaHei', Roboto, sans-serif;
   font-size: 16px;
@@ -37,6 +54,7 @@ p {
   margin: 0;
 }
 
+/* 应用挂载点：撑满一屏 */
 #app {
   min-height: 100vh;
 }

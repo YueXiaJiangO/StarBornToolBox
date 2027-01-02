@@ -1,4 +1,6 @@
 <script setup lang="ts">
+  // 子组件不直接改父组件的数据：输入变化后 emit 出去，父组件用 v-model:xxx 接收
+  // （v-model:xxx 会自动对应这里的 update:xxx 事件，所以模板里要手写 :model-value + @update）
   const emit = defineEmits<{
     'update:keyword': [value: string];
     'update:selectedRole': [value: string]

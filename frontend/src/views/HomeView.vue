@@ -2,11 +2,9 @@
   import { onMounted, ref } from 'vue';
   import axios from 'axios';
   
-  // 定义响应式变量
   const health = ref('未检查') // 后端健康状态
   const error = ref('') // 错误信息
   
-  // 定义异步函数检查后端健康状态
   async function checkHealth() {
     try {
       const { data } = await axios.get('/api/health') 
@@ -16,7 +14,6 @@
     }
   }
   
-  // 在组件挂载时调用检查健康状态的函数
   onMounted(() => {
     checkHealth()
   })

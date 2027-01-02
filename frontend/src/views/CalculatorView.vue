@@ -2,6 +2,7 @@
 </script>
 
 <template>
+  <!-- 计算器占位页，后续阶段再填计算逻辑 -->
   <el-container>
     <el-header>
       <h1>Calculator</h1>
