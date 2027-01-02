@@ -12,3 +12,16 @@ export interface CatalogItem {
     diff_color: string;
     battle_tag: string;
 }
+
+export interface DishIngredient {
+    name: string;
+    qty: number;
+    unitPrice: number
+}
+export interface Dish {
+    id: string;
+    name: string;
+    quality: number;
+    sellPrice: number;
+    recipe: DishIngredient[]
+}
